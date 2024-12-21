@@ -1,0 +1,3 @@
+ScriptName ARC_Vault:ARC_SQ_HZN_Jump Extends Quest
+
+ReferenceAlias Property CreatedTargetMarker Mandatory Const Auto
