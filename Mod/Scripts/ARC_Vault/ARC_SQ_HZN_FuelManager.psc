@@ -72,10 +72,13 @@ EndFunction
 
 
 Function StationJumped()
-    ObjectReference FuelContainer = GetLinkedRef(FuelContainerKeyword)
+    ;fixes bug where fuel gets removed even if fuel mechanic not enabled
+    if (IsFuelMechanicEnabled.GetValue() == 1)
+        ObjectReference FuelContainer = GetLinkedRef(FuelContainerKeyword)
 
-    FuelContainer.RemoveResources(Helium3, RequiredFuelPerJump, true)
-    self.SetFuelCounters()
+        FuelContainer.RemoveResources(Helium3, RequiredFuelPerJump, true)
+        self.SetFuelCounters()
+    endif
 EndFunction
 
 

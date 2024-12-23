@@ -43,6 +43,15 @@ Function KlaxonControl(bool whatState)
 
 	; 	index += 1
 	; EndWhile
+
+; Function DoSomethingToLinkedRefChainReallySlowButFancy(ObjectReference akRef, Keyword akLinkKeyword - None)
+;     ObjectReference myLinkedRef = akRef.GetLinkedRef(akLinkKeyword)
+;     if myLinkedRef
+;         debug.Notification("I am doing something to " + myLinkedRef)
+;         ; YourCodeHere
+;         DoSomethingToLinkedRefChainReallySlowButFancy(myLinkedRef)
+;     endif
+; EndFunction
 	
 EndFunction
 
