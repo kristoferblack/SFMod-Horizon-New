@@ -2,6 +2,8 @@ ScriptName ARC_Vault:ARC_SQ_HZN_PortalManager extends Quest
 
 RefCollectionAlias Property PortalTogglers Mandatory Const Auto
 
+Quest Property PortalManagerQuest Mandatory Const Auto
+
 ; CustomEvent ControlPortals
 ; CustomEvent PortalToggleAction
 
@@ -12,24 +14,36 @@ RefCollectionAlias Property PortalTogglers Mandatory Const Auto
 ; ObjectReference[] LinkedTogglers
 
 Event OnInit()
-    OneKUtils.Trace("PortalManager quest init")
-    OneKUtils.Trace(PortalTogglers.GetArray().length)
-    ; StartPortal = self.GetLinkedRef()
-    ; LinkedPortals = StartPortal.GetLinkedRefChain() as ObjectReference[]
-    ; LinkedTogglers = self.GetRefsLinkedToMe()
+    ; if (!PortalManagerQuest.IsRunning())
+    ;     PortalManagerQuest.reset()
+    ;     PortalManagerQuest.start()
+    ; endif
 
-    ; OneKUtils.Trace("Linked Toggers: " + LinkedTogglers.length)
-
-    ; int index = 0
-
-    ; While (index < LinkedTogglers.Length)
-    ;     ObjectReference toggler = LinkedTogglers[index]
-        
-    ;     OneKUtils.Trace(index + " of " + LinkedTogglers.length + " -- "+ toggler)
-
-    ;     index += 1
-    ; EndWhile
+    if (PortalManagerQuest.IsRunning())
+        PortalManagerQuest.stop()
+        PortalManagerQuest.reset()
+    endif
 EndEvent
+
+; Event OnInit()
+;     OneKUtils.Trace("PortalManager quest init")
+;     ; OneKUtils.Trace("How many togglers? B" + PortalTogglers.GetArray().length)
+;     ; StartPortal = self.GetLinkedRef()
+;     ; LinkedPortals = StartPortal.GetLinkedRefChain() as ObjectReference[]
+;     ; LinkedTogglers = self.GetRefsLinkedToMe()
+
+;     ; OneKUtils.Trace("Linked Toggers: " + LinkedTogglers.length)
+
+;     ; int index = 0
+
+;     ; While (index < LinkedTogglers.Length)
+;     ;     ObjectReference toggler = LinkedTogglers[index]
+        
+;     ;     OneKUtils.Trace(index + " of " + LinkedTogglers.length + " -- "+ toggler)
+
+;     ;     index += 1
+;     ; EndWhile
+; EndEvent
 
 ; Event ARC_Vault:ARC_SQ_HZN_PortalManager.PortalToggleAction(ARC_Vault:ARC_SQ_HZN_PortalManager akSender, var[] akParams)
 

@@ -8,15 +8,17 @@ Bool arcPlayerHasActivatedArmillary = false
 
 
 Event OnLoad()
-	self.WaitFor3DLoad()
+	if (self.WaitFor3DLoad())
+		ObjectReference linkedTarget = GetLinkedRef(LinkedObjectKeyword)
 
-   	ObjectReference linkedTarget = GetLinkedRef(LinkedObjectKeyword)
-
-	if (arcPlayerHasActivatedArmillary == true)
-		ControlArmillary("Open")
+		if (arcPlayerHasActivatedArmillary == true)
+			ControlArmillary("Open")
+		Else
+			Debug.Trace("FALSE - player hasnt activated armillary")
+			ControlArmillary("Close")
+		endif
 	Else
-		Debug.Trace("FALSE - player hasnt activated armillary")
-		ControlArmillary("Close")
+		Debug.Trace("[Armillary] 3D did not load in time")
 	endif
 EndEvent
 

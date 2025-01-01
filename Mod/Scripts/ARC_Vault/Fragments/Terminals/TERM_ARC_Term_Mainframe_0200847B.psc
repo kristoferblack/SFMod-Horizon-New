@@ -46,5 +46,6 @@ EndFunction
 
 ARC_Vault:ARC_SQ_HZN_FuelManager Property FuelManager Auto Const Mandatory
 ARC_Vault:ARC_SQ_HZN_Main Property ARC_SQ_HZN_Main Auto Const Mandatory
+ARC_Vault:ARC_SQ_HZN_Station Property ARC_SQ_HZN_Station Auto Const Mandatory
 
 Quest Property StationFollowQuest Mandatory Const Auto
