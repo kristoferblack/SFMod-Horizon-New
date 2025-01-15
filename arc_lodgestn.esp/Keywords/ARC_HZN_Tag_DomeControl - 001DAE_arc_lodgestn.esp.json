@@ -1,0 +1,9 @@
+{
+  "FormKey": "001DAE:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Tag_DomeControl",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Applies a label detailing the dome control toggle",
+  "Type": "None",
+  "FNAM": "0x00000000"
+}

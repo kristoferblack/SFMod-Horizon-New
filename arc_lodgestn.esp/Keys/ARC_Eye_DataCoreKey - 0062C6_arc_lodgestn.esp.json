@@ -1,0 +1,32 @@
+{
+  "FormKey": "0062C6:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "EditorID": "ARC_Eye_DataCoreKey",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-0.075683594, -0.040771484, -0.0012512207",
+    "Second": "0.06817627, 0.04348755, 0.009765625"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Inventory": "08BA08:Starfield.esm"
+  },
+  "XALG": "0x0800000000000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Security Key"
+  },
+  "Model": {
+    "File": "SetDressing\\Keycards\\GenericSecurity_Keycard.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "022CE4:Starfield.esm",
+    "022CE3:Starfield.esm",
+    "0418CC:Starfield.esm"
+  ],
+  "Flags": 1
+}

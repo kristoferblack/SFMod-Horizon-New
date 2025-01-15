@@ -1,0 +1,14 @@
+{
+  "FormKey": "005F86:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_HYD_OxyUnit_Endcap02",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-3.1688669, -0.55846125, -0.40574193",
+    "Second": "0.8489012, 0.5610897, 0.42574263"
+  },
+  "ODTY": 0.0,
+  "Cell": "005F75:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x08000000",
+  "MaterialSwaps": []
+}

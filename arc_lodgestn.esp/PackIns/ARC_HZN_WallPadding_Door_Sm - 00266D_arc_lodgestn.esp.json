@@ -1,0 +1,28 @@
+{
+  "FormKey": "00266D:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_WallPadding_Door_Sm",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.016988456, -0.039609276, -0.006952584",
+    "Second": "4.022483, 0.040833578, 3.0136096"
+  },
+  "ODTY": 0.0,
+  "Filter": "ARC/Wall_Padding\\",
+  "Cell": "002679:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ARC Wall Padding"
+  },
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

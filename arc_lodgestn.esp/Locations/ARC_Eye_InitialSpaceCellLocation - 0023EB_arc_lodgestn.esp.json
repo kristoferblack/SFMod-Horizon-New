@@ -1,0 +1,286 @@
+{
+  "FormKey": "0023EB:arc_lodgestn.esp",
+  "EditorID": "ARC_Eye_InitialSpaceCellLocation",
+  "FormVersion": 576,
+  "MasterPersistLocationReferences": [
+    {
+      "Actor": "001745:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001458:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "002BF4:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "004DEA:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "002BF1:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "00173B:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001A80:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001A82:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001A83:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "002BF7:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "00145A:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001746:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "0013CA:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001A81:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    }
+  ],
+  "LocationCellUniqueReferences": [
+    {
+      "GenericBaseForm": "001A05:arc_lodgestn.esp",
+      "Ref": "004DEA:arc_lodgestn.esp",
+      "Location": "0023EB:arc_lodgestn.esp"
+    }
+  ],
+  "MasterUniqueNpcs": [],
+  "MasterSpecialReferences": [
+    {
+      "LocationRefType": "002419:arc_lodgestn.esp",
+      "Marker": "004DEA:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0008E2:arc_lodgestn.esp",
+      "Location": "000806:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0008E3:arc_lodgestn.esp",
+      "Location": "000806:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0008E4:arc_lodgestn.esp",
+      "Location": "000806:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0008E5:arc_lodgestn.esp",
+      "Location": "000806:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "00092D:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "00092E:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "024DC8:Starfield.esm",
+      "Marker": "0022B8:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "3E8651:Starfield.esm",
+      "Marker": "0022B8:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "2B565B:Starfield.esm",
+      "Marker": "000906:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "3F7774:Starfield.esm",
+      "Marker": "000CB4:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0013B6:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0013BC:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "00196D:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0019A7:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0019AA:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "045CC2:Starfield.esm",
+      "Marker": "0019CA:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "2AC963:Starfield.esm",
+      "Marker": "001A9E:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "289561:Starfield.esm",
+      "Marker": "006BE9:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "2AC963:Starfield.esm",
+      "Marker": "000A46:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "002419:arc_lodgestn.esp",
+      "Marker": "004DEA:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "02271F:Starfield.esm",
+      "Marker": "00241F:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "002418:arc_lodgestn.esp",
+      "Marker": "00241F:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    }
+  ],
+  "MasterInitiallyDisabledReferences": [
+    "00196D:arc_lodgestn.esp",
+    "0019A7:arc_lodgestn.esp",
+    "0019AA:arc_lodgestn.esp",
+    "0019CA:arc_lodgestn.esp"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Station"
+  },
+  "Keywords": [
+    "01674E:Starfield.esm",
+    "2253D1:Starfield.esm",
+    "080237:Starfield.esm",
+    "2B4324:Starfield.esm"
+  ],
+  "Faction": {
+    "SystemLevel": 40,
+    "UnknownDATA2": 25600
+  },
+  "ParentLocation": "0020D6:arc_lodgestn.esp",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0,
+  "TNAM": 45.0
+}

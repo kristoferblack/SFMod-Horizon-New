@@ -1,0 +1,13 @@
+{
+  "FormKey": "002440:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_LeveledSpaceCell",
+  "FormVersion": 576,
+  "Entries": [
+    {
+      "Level": 1,
+      "Unused": 19924,
+      "Reference": "002D07:arc_lodgestn.esp",
+      "Count": 1
+    }
+  ]
+}

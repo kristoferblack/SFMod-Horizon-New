@@ -1,0 +1,35 @@
+{
+  "FormKey": "001DAC:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_PerkManager",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_PerkManager",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LabelManagerPerk",
+            "Object": "001DA9:arc_lodgestn.esp"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "ExtraBindDataVersion": 0,
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled"
+    ],
+    "Unused": "0x000000"
+  },
+  "UnusedConditions": [],
+  "Aliases": []
+}

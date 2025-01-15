@@ -1,0 +1,120 @@
+{
+  "FormKey": "0048D4:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "ARC_ModelA_Expedition_Nasa",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-0.591797, -0.3623047, 0",
+    "Second": "0.59179676, 1.0341797, 1.2373047"
+  },
+  "ODTY": 0.0,
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 15,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 6
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "24562",
+  "Factions": [
+    {
+      "Faction": "00299F:Starfield.esm"
+    }
+  ],
+  "DeathItem": "1312B5:Starfield.esm",
+  "Voice": "2BCA57:Starfield.esm",
+  "DefaultTemplate": "1312B7:Starfield.esm",
+  "TemplateActors": {
+    "StatsTemplate": "1312B7:Starfield.esm",
+    "AiDataTemplate": "1312B7:Starfield.esm",
+    "AiPackagesTemplate": "1312B7:Starfield.esm",
+    "ModelOrAnimationTemplate": "1312B7:Starfield.esm",
+    "BaseDataTemplate": "1312B7:Starfield.esm",
+    "InventoryTemplate": "1312B7:Starfield.esm",
+    "ScriptTemplate": "1312B7:Starfield.esm",
+    "DefPackListTemplate": "1312B7:Starfield.esm",
+    "AttackDataTemplate": "1312B7:Starfield.esm",
+    "KeywordsTemplate": "1312B7:Starfield.esm",
+    "Unknown2": "1312B7:Starfield.esm"
+  },
+  "Race": "005629:Starfield.esm",
+  "Skin": "319B43:Starfield.esm",
+  "CombatOverridePackageList": "0102ED:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C3:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C4:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C6:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C7:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C8:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002D4:Starfield.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002D5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002DA:Starfield.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Starfield.esm",
+      "Value": 130.0
+    },
+    {
+      "ActorValue": "2102C3:Starfield.esm",
+      "Value": 0.55
+    }
+  ],
+  "NativeTerminal": "1AE420:Starfield.esm",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true
+    }
+  ],
+  "Class": "010B2F:Starfield.esm",
+  "CalculatedHealth": 265,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "0187B6:Starfield.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "DefaultPackageList": "26F689:Starfield.esm",
+  "Tints": [],
+  "SkinToneIndex": 0,
+  "Pronoun": "Unspecified",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "FormKey": "0014C3:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_STRY_DataCore",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.08850098, -0.06524568, -0.00024414062",
+    "Second": "0.0881958, 0.06524748, 0.021881104"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Inventory": "0162A7:Starfield.esm"
+  },
+  "XALG": "0x0800000000000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Daily Crew Report: Day ???"
+  },
+  "Model": {
+    "File": "Items\\DataSlate\\DataSlate01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "We attempted another manual override today, but the station's systems reacted unpredictably. The core's functions seem... random, as if running on pre-determined routines no one fully understands. There's no logic to the jumps, no pattern. Every calculation comes back different. We're adrift.\r\n\r\n[Data corrupted] ...origin protocols suggest the station might not be from this galaxy, or even from this dimension (???). We've come across files referencing places we've never heard of, events that defy explanation. The more we dig, the less familiar the data becomes.\r\n\r\nStrange signals persist in the corefaint, repetitive pulses that don't correlate with any known transmissions. The techs say it's from the station's comms equipment picking up cosmic noise, but others think it's a warning, a kind of deterrent for anyone who tries to access certain files. One of the engineers tried to trace it and collapsed moments later, claiming he saw something in the dataa shape, maybe? He couldn't describe it, but it shook him.\r\n\r\n[DATA CORRUPTED]"
+  },
+  "PickupSound": {
+    "Start": "3ab34823-87d6-d2c0-6fc0-21a73d163797"
+  },
+  "DropdownSound": {
+    "Start": "6c474054-5b00-4ba2-302a-3ac846a9f190"
+  },
+  "Keywords": [
+    "1FC86C:Starfield.esm",
+    "100557:Starfield.esm"
+  ],
+  "Flags": [
+    "0x20"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "DNAMUnknown": 1,
+  "CNAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ENAM": {
+    "TargetLanguage": "English",
+    "Value": "Systems Analysis: Cycle ???"
+  },
+  "FNAM": {
+    "TargetLanguage": "English",
+    "Value": "**Data Partially Corrupted**"
+  },
+  "InventoryArt": "0C64CD:Starfield.esm"
+}

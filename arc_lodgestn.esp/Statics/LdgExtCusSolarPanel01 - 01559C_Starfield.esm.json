@@ -1,0 +1,25 @@
+{
+  "FormKey": "01559C:Starfield.esm",
+  "EditorID": "LdgExtCusSolarPanel01",
+  "FormVersion": 576,
+  "Version2": 14,
+  "ObjectBounds": {
+    "First": "-8.347675, 7.117301, 4.0791774",
+    "Second": "10.6992, 55.52746, 22.460037"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "Architecture\\SpaceStationKit\\LdgExtCusSolarPanel01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

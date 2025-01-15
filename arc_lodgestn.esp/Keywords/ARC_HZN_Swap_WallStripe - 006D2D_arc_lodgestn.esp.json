@@ -1,0 +1,13 @@
+{
+  "FormKey": "006D2D:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Swap_WallStripe",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "For wall stripe color on wall panels.",
+  "Type": "52",
+  "FNAM": "0x00000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wall Padding - Wall Stripe"
+  }
+}

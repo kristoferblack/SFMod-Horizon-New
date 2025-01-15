@@ -1,0 +1,1276 @@
+{
+  "FormKey": "006DFA:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "PackInARCHZNOrbitalRingStorageCell",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "IsInteriorCell"
+  ],
+  "Lighting": {
+    "AmbientColor": "#00000000",
+    "DirectionalColor": "#00000000",
+    "FogNearColor": "#00000000",
+    "DirectionalFade": 1.0,
+    "FogPower": 1.0,
+    "FogFarColor": "#00000000",
+    "FogMax": 1.0,
+    "Unknown1": 1951,
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#00000000",
+    "ForColorHighFar": "#00000000",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0,
+    "Unknown2": 3
+  },
+  "LightingTemplate": "Null",
+  "WaterHeight": 3.4028235E+38,
+  "XILS": 1.0,
+  "ImageSpace": "06AD68:Starfield.esm",
+  "UnknownGroupData": 1,
+  "PersistentUnknownGroupData": 1,
+  "Persistent": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "006E27:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "12A0C4:Starfield.esm",
+      "ReferenceGroup": "000DFF:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "0010A3:arc_lodgestn.esp"
+      ],
+      "FactionRank": 0,
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "IsActivationPoint": true,
+      "Scale": 2.3999999,
+      "Position": "0, 0, -0.04"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000E3C:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "23AEDC:Starfield.esm",
+      "LayeredMaterialSwaps": [
+        "006ACF:arc_lodgestn.esp",
+        "000B4E:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000FF9:arc_lodgestn.esp",
+      "IsActivationPoint": true,
+      "Scale": 5.3599997,
+      "Position": "0, 0, -1.7"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000E21:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "12A0C4:Starfield.esm",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "000B4E:arc_lodgestn.esp"
+      ],
+      "FactionRank": 0,
+      "AttachRef": "000E3C:arc_lodgestn.esp",
+      "IsActivationPoint": true,
+      "Scale": 1.28,
+      "Position": "0, 0, 1.8000001",
+      "Rotation": "0, -3.1415927, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000FF9:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "38715B:Starfield.esm",
+      "IsActivationPoint": true,
+      "Position": "0, 0, 7.04"
+    }
+  ],
+  "TemporaryUnknownGroupData": 1,
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "002DCC:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Components": [
+        {
+          "MutagenObjectType": "ObjectPaletteDefaultsComponent",
+          "ObjectPlacementDefaults": {
+            "Unknown5": 7E-45,
+            "Unknown6": 1.0,
+            "Unknown14": 1.0,
+            "Unknown16": 1.0,
+            "Unknown17": 1.0,
+            "Unknown20": 3.4028235E+38
+          }
+        }
+      ],
+      "Base": "03F808:Starfield.esm"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EA5:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "000EA4:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Position": "-14.48, 0.19999999, 1.03",
+      "Rotation": "-1.0471976, 0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EA1:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "000EA4:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Position": "14.5199995, -0.17999999, 1.04",
+      "Rotation": "1.0471976, 0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EA8:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "000EA4:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Position": "0.16, 14.48, 1.04",
+      "Rotation": "-0, 1.0471976, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EAE:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EAD:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-28.75, -0.39999998, 1.1",
+      "Rotation": "0, -1.5707964, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EAF:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EAD:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-28.75, 0.5000001, 1.1",
+      "Rotation": "0, -1.5707964, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EB1:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EB0:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-20.58639, -20.123608, 1.1",
+      "Rotation": "1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EB2:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EB0:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-19.949999, -20.76, 1.1",
+      "Rotation": "1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EB9:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EB6:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "0.39999437, -28.800001, 1.1",
+      "Rotation": "1.5707964, -0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EBD:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EB6:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-0.5, -28.800001, 1.1",
+      "Rotation": "1.5707964, -0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000ED0:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EC9:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "19.97361, -20.72639, 1.1",
+      "Rotation": "1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000ED6:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EC9:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "20.609999, -20.09, 1.1",
+      "Rotation": "1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF1:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EF0:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "0.41999012, 28.739996, 1.1",
+      "Rotation": "-1.5707964, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF3:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EF0:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-0.48, 28.74, 1.1",
+      "Rotation": "-1.5707964, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF5:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EF4:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-20.619999, 20.05, 1.1",
+      "Rotation": "-1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF6:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EF4:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "-19.983606, 20.686388, 1.1",
+      "Rotation": "-1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF7:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EAC:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "19.97, 20.66, 1.1",
+      "Rotation": "-1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000EF8:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000EAC:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "20.606384, 20.02361, 1.1",
+      "Rotation": "-1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000FFB:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000FFA:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "28.769995, -0.49999276, 1.1",
+      "Rotation": "1.7391415, 1.5707964, 4.8807344"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000FFC:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE6C:Starfield.esm",
+      "ReferenceGroup": "000FFA:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "000B4F:arc_lodgestn.esp"
+      ],
+      "AttachRef": "006E27:arc_lodgestn.esp",
+      "Scale": 1.9499999,
+      "Position": "28.769999, 0.39999998, 1.1",
+      "Rotation": "1.7391415, 1.5707964, 4.8807344"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010E4:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "0.4248955, -28.348492, 1.1299993",
+      "Rotation": "-1.5707964, 0, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010E5:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "0.4248955, -16.148485, 1.1399996",
+      "Rotation": "1.5707964, -0, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010E6:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "0.42, -17.539999, 1.13",
+      "Rotation": "-1.8279349, 1.5707964, 4.4552507"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010E7:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "0.52120185, -15.63, 1.1422263",
+      "Rotation": "0, -1.5707964, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010E9:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-0.53561807, -15.631515, 1.1400007",
+      "Rotation": "0, 1.5707964, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010EA:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-0.42489603, -17.541513, 1.1300007",
+      "Rotation": "3.1415927, 1.5707964, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010EB:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-0.42000034, -16.15, 1.1400003",
+      "Rotation": "1.5707964, 0, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010EC:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-0.41999987, -28.349998, 1.13",
+      "Rotation": "-1.5707964, 0, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010ED:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "0010E3:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "-0.008704931, -15.271088, 1.14",
+      "Rotation": "-1.5707964, 0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010EF:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "15.291089, -0.008705452, 1.14",
+      "Rotation": "2.400751, -1.5707964, 3.882435"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F0:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "28.369999, -0.42000037, 1.13",
+      "Rotation": "3.1415927, -1.5707964, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F1:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "16.169998, -0.41999847, 1.1400003",
+      "Rotation": "-3.1415927, 1.5707964, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F2:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "17.561516, -0.42489654, 1.1300007",
+      "Rotation": "-1.5707964, 0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F3:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "15.651514, -0.5356181, 1.1400007",
+      "Rotation": "-1.5707964, -0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F4:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "15.650001, 0.5212018, 1.1422263",
+      "Rotation": "1.5707964, 0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F5:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "17.56, 0.42, 1.13",
+      "Rotation": "-1.5707964, 0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F6:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "16.168484, 0.42489594, 1.1399996",
+      "Rotation": "-3.1415927, 1.5707964, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F7:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010EE:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "28.368488, 0.42489594, 1.1299993",
+      "Rotation": "3.1415927, -1.5707964, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010F9:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-0.42489716, 28.378487, 1.1299993",
+      "Rotation": "1.5707964, 0, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FA:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-0.42489526, 16.178484, 1.1399996",
+      "Rotation": "-1.5707964, -0, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FB:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-0.42, 17.57, 1.13",
+      "Rotation": "2.766528, -1.5707964, 0.37506443"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FC:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-0.5211992, 15.660002, 1.1422263",
+      "Rotation": "-2.7638257, 1.5707964, 0.3777666"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FD:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "0.5356207, 15.661514, 1.1400007",
+      "Rotation": "2.7638254, -1.5707964, 0.3777666"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FE:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "0.42489722, 17.571516, 1.1300007",
+      "Rotation": "2.766528, -1.5707964, 0.37506443"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0010FF:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "0.41999915, 16.179998, 1.1400003",
+      "Rotation": "-1.5707964, -0, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001101:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "0.42000106, 28.379997, 1.13",
+      "Rotation": "1.5707964, 0, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001102:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "0010F8:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "0.008706123, 15.301089, 1.14",
+      "Rotation": "1.5707964, 0, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001104:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "-15.28109, 0.018707484, 1.14",
+      "Rotation": "2.990318, 1.5707964, 6.131911"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001105:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-28.359997, 0.43000242, 1.13",
+      "Rotation": "-2.779505, 1.5707964, 5.0744767"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001106:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-16.159998, 0.4300005, 1.1400003",
+      "Rotation": "2.779505, -1.5707964, 1.9328835"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001107:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-17.551516, 0.43489668, 1.1300007",
+      "Rotation": "1.5707964, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001108:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-15.641515, 0.5456221, 1.1400007",
+      "Rotation": "1.5707964, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001109:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-15.640001, -0.5111978, 1.1422263",
+      "Rotation": "-1.5707964, 0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00110A:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-17.55, -0.41, 1.13",
+      "Rotation": "1.5707964, -0, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00110B:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-16.158484, -0.4148958, 1.1399996",
+      "Rotation": "2.779505, -1.5707964, 1.9328835"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00110C:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001103:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-28.358486, -0.4148958, 1.1299993",
+      "Rotation": "-2.779505, 1.5707964, 5.0744767"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00110E:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "000EA4:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Position": "-0.14, -14.32, 1.04",
+      "Rotation": "-0, -1.0471976, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001110:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "-10.722497, 10.85878, 1.14",
+      "Rotation": "1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001111:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-19.679852, 20.397793, 1.13",
+      "Rotation": "1.5707964, 0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001112:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-11.053151, 11.77109, 1.1400003",
+      "Rotation": "-1.5707964, -0.7853982, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001113:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-12.033639, 12.758505, 1.1300007",
+      "Rotation": "1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001114:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-10.604772, 11.486223, 1.1400007",
+      "Rotation": "1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001115:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-11.350987, 10.737869, 1.1422263",
+      "Rotation": "-1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001116:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-12.63, 12.16, 1.13",
+      "Rotation": "1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001117:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-11.649512, 11.172588, 1.1399996",
+      "Rotation": "-1.5707964, -0.7853982, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001118:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00110F:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-20.276218, 19.79929, 1.1299993",
+      "Rotation": "1.5707964, 0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111A:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-19.74929, -20.396214, 1.1299993",
+      "Rotation": "-1.5707964, 0.7853982, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111B:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-11.122587, -11.769508, 1.1399996",
+      "Rotation": "1.5707964, -0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111C:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-12.11, -12.75, 1.13",
+      "Rotation": "1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111D:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-10.68787, -11.4709835, 1.1422263",
+      "Rotation": "-1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111E:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "-11.436223, -10.724768, 1.1400007",
+      "Rotation": "1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00111F:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "-12.708503, -12.153639, 1.1300007",
+      "Rotation": "1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001120:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-11.721089, -11.173147, 1.1400003",
+      "Rotation": "1.5707964, -0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001121:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "-20.347794, -19.799849, 1.13",
+      "Rotation": "-1.5707964, 0.7853982, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001122:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "001119:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "-10.80878, -10.842495, 1.14",
+      "Rotation": "-1.5707964, 0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001124:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "10.806277, -10.7994795, 1.1400007",
+      "Rotation": "-1.5707964, -0.7853982, 1.5707964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001125:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "19.763632, -20.338497, 1.1300007",
+      "Rotation": "-1.5707964, -0.7853982, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001126:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "11.13693, -11.711797, 1.140001",
+      "Rotation": "1.5707964, 0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001127:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "12.117419, -12.69921, 1.1300014",
+      "Rotation": "-1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001128:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "10.688555, -11.426926, 1.1400014",
+      "Rotation": "-1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00112A:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "11.434767, -10.678571, 1.142227",
+      "Rotation": "1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00112B:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "12.713781, -12.100706, 1.1300007",
+      "Rotation": "-1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00112C:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "11.733291, -11.113294, 1.1400003",
+      "Rotation": "1.5707964, 0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00112D:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "001123:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "20.359999, -19.74, 1.13",
+      "Rotation": "-1.5707964, -0.7853982, 0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00112F:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "19.85051, 20.233715, 1.1299993",
+      "Rotation": "1.5707964, -0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001130:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "11.223809, 11.607014, 1.1399996",
+      "Rotation": "-1.5707964, 0.7853982, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001132:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "12.211221, 12.587502, 1.13",
+      "Rotation": "-1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001133:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "10.789087, 11.308489, 1.1422263",
+      "Rotation": "1.5707964, 0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001134:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "29AE69:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "005FAC:arc_lodgestn.esp",
+        "00110D:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.26,
+      "Position": "11.537442, 10.562275, 1.1400007",
+      "Rotation": "-1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001135:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "2A0791:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.27,
+      "Position": "12.809726, 11.991141, 1.1300007",
+      "Rotation": "-1.5707964, -0.7853982, 4.712389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001136:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "11.82231, 11.0106535, 1.1400003",
+      "Rotation": "-1.5707964, 0.7853982, -0"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001137:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1F8FDE:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 1.3199999,
+      "Position": "20.449009, 19.637352, 1.13",
+      "Rotation": "1.5707964, -0.7853982, 3.1415927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "001138:arc_lodgestn.esp",
+      "FormVersion": 576,
+      "Base": "1FFE11:Starfield.esm",
+      "ReferenceGroup": "00112E:arc_lodgestn.esp",
+      "LayeredMaterialSwaps": [
+        "0010E1:arc_lodgestn.esp"
+      ],
+      "AttachRef": "000E21:arc_lodgestn.esp",
+      "Scale": 0.41,
+      "Position": "10.91, 10.679999, 1.14",
+      "Rotation": "1.5707964, -0.7853982, 4.712389"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

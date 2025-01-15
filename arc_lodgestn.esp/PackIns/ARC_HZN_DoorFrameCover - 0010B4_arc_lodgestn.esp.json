@@ -1,0 +1,28 @@
+{
+  "FormKey": "0010B4:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_DoorFrameCover",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.119320706, -0.2692414, -0.061233036",
+    "Second": "2.4398255, 2.3993301, 0.062458795"
+  },
+  "ODTY": 0.0,
+  "Filter": "ARC\\",
+  "Cell": "0010AA:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door Frame Cover"
+  },
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

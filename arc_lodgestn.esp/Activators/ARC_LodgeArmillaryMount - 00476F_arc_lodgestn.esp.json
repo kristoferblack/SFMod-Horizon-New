@@ -1,0 +1,21 @@
+{
+  "FormKey": "00476F:arc_lodgestn.esp",
+  "EditorID": "ARC_LodgeArmillaryMount",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.91164553, -0.9116434, -0.34064913",
+    "Second": "0.91159666, 0.9115988, 0.62755567"
+  },
+  "ODTY": 0.0,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Artifact Simulation"
+  },
+  "Model": {
+    "File": "Architecture\\City\\NewAtlantis\\Lodge\\NA_LodgeArmillary01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "ActivationAngle": 360
+}

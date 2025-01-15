@@ -1,0 +1,57 @@
+{
+  "FormKey": "006D7E:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_STRY_Hydroponics",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.08850098, -0.06524568, -0.00024414062",
+    "Second": "0.0881958, 0.06524748, 0.021881104"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Inventory": "0162A7:Starfield.esm"
+  },
+  "XALG": "0x0800000000000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Log: Growth Patterns"
+  },
+  "Model": {
+    "File": "Items\\DataSlate\\DataSlate01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "I've worked with plants my whole life, and I've never seen anything like this. Linden said it's probably just a reaction to long-term microgravity or some sort of benign mutation, but I can't accept that. This isn't random. It's like the plants are responding to somethingan influence I can't measure. Their growth patterns are almost... intentional.\r\n\r\n[Data corrupted] ...Connelly came in two cycles ago and took some samples without asking. I caught her muttering about 'airborne anomalies,' but she wouldn't explain. She's been acting erratic, though I can't say I blame her. This place wears on everyone. Still, the things she's implyingthat the [Data corrupted], or the environmentit's too much to process.\r\n\r\nI've noticed other changes. The air in here feels heavier than it should. I ran a full diagnostic on the filtration systemnothing out of the ordinary. The crew's avoiding this level, and I don't blame them. Even I feel it now, the way the quiet sinks into you. The hum of the machines used to be a comfort, but now it feels oppressive, like the walls themselves are... watching.\r\n\r\n[Data corrupted] ...last jump left us in a system with no visible stars. Just an expanse of black. I swear the plants reacted immediately. Their growth accelerated overnight. I came in this morning to find vines tangled in the filtration system, and one of the root systems snaked through some of the vents. Curiously, not all of the plant pods were affected by the rapid growth spurt. Why? "
+  },
+  "PickupSound": {
+    "Start": "3ab34823-87d6-d2c0-6fc0-21a73d163797"
+  },
+  "DropdownSound": {
+    "Start": "6c474054-5b00-4ba2-302a-3ac846a9f190"
+  },
+  "Keywords": [
+    "1FC86C:Starfield.esm",
+    "100557:Starfield.esm"
+  ],
+  "Flags": [
+    "0x20"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "DNAMUnknown": 1,
+  "CNAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ENAM": {
+    "TargetLanguage": "English",
+    "Value": "Hydroponics Log - Technician A. Sorin\r\nLocation: Hydroponics Lab, Level B"
+  },
+  "FNAM": {
+    "TargetLanguage": "English",
+    "Value": "**Data Partially Corrupted**\r\nDate: Unknown"
+  },
+  "InventoryArt": "0C64CD:Starfield.esm"
+}

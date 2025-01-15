@@ -1,0 +1,55 @@
+{
+  "FormKey": "006D75:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "ARC_HorizonStationPlanetData",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed"
+  ],
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    },
+    {
+      "MutagenObjectType": "FullNameComponent",
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Horizon Station"
+      }
+    },
+    {
+      "MutagenObjectType": "ModelComponent",
+      "Model": {
+        "FLLD": "0x01000000"
+      }
+    }
+  ],
+  "Worldspaces": [],
+  "SurfaceTree": "Null",
+  "GNAM": "0x0000803F",
+  "Name": "Horizon Station",
+  "BodyType": "4",
+  "DNAM": "0x0E000000415243457965486F6C64696E670001",
+  "ENAM": "0x0000002072D6E9400000002072D6E9400000000000000000000000000000000000000000000000800000002072D6E940000000000000000000000000000000000100000000000000",
+  "IDs": {
+    "StarId": 89684,
+    "PrimaryPlanetId": 5,
+    "PlanetId": 13
+  },
+  "Details": {
+    "SpectralClass": "",
+    "CatalogueId": "",
+    "Life": "",
+    "Magnetosphere": "",
+    "MassInKg": "",
+    "Type": "",
+    "SettledStar": "",
+    "Special": ""
+  },
+  "KNAM": "0x00000000000000000000F03F000000000000F03F000000000000000000",
+  "NNAM": "0x00000000",
+  "Temperature": 0.0,
+  "Density": 1.0,
+  "PerihelionAngleDegrees": 1.0
+}

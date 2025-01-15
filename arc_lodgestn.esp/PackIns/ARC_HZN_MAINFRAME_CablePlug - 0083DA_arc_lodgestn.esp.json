@@ -1,0 +1,23 @@
+{
+  "FormKey": "0083DA:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_MAINFRAME_CablePlug",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.17756644, -0.17403907, -0.38679492",
+    "Second": "0.1735492, 0.17421749, 0.47578317"
+  },
+  "ODTY": 0.0,
+  "Cell": "0083D3:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "FormKey": "001608:arc_lodgestn.esp",
+  "EditorID": "ARC_DisplayFilter_Rifles_Pistols_Melee_Heavy",
+  "FormVersion": 576,
+  "Items": [
+    "0FAEBF:Starfield.esm",
+    "0FAEC0:Starfield.esm",
+    "244895:Starfield.esm",
+    "103805:Starfield.esm"
+  ],
+  "ANAM": "Null"
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "005037:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_HYD_OxyUnit_Endcap01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-2.8116908, -0.44227558, -0.0013841372",
+    "Second": "0.15608525, 0.4659817, 0.4920982"
+  },
+  "ODTY": 0.0,
+  "Cell": "00502E:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

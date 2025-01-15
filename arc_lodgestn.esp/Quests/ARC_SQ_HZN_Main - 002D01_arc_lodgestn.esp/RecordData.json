@@ -1,0 +1,154 @@
+{
+  "FormKey": "002D01:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_Main",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_Main",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Alias_InitialMapMarker",
+            "Object": "002D01:arc_lodgestn.esp",
+            "Alias": 14
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HorizonStation",
+            "Object": "004DEA:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LocTypeMajorOrbital",
+            "Object": "070A54:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Alias_CreatedTargetMarker",
+            "Object": "002D04:arc_lodgestn.esp",
+            "Alias": 2
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LightMarker01",
+            "Object": "004065:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Alias_TargetLocation",
+            "Object": "002D01:arc_lodgestn.esp",
+            "Alias": 0
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Alias_StationShipRef",
+            "Object": "002D01:arc_lodgestn.esp",
+            "Alias": 2
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FuelManager",
+            "Object": "006FDA:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "StationGravJumpFX",
+            "Object": "0D9E5D:ShatteredSpace.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Klaxon",
+            "Object": "002201:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IsFuelMechanicEnabled",
+            "Object": "0070B4:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LightMarker02",
+            "Object": "00406A:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "JumpQuest",
+            "Object": "002D04:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SQ_PlayerShip",
+            "Object": "0174A2:Starfield.esm"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "ExtraBindDataVersion": 0,
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Flags": [
+      "StartGameEnabled",
+      "StartsEnabled",
+      "WarnOnAliasFillFailure"
+    ],
+    "Unused": "0x000000"
+  },
+  "UnusedConditions": [],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "Name": "TargetLocation",
+      "Flags": [
+        "Optional",
+        "AllowReuseInQuest",
+        "AllowReserved",
+        "AllowCleared"
+      ],
+      "ALFG": 0
+    },
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "ID": 12,
+      "Name": "InitialLocation",
+      "Flags": [],
+      "ALFG": 0,
+      "SpecificLocation": "0023EB:arc_lodgestn.esp"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 2,
+      "Name": "StationShipRef",
+      "Flags": [
+        "AllowReuseInQuest",
+        "AllowDead",
+        "AllowDisabled",
+        "AllowReserved"
+      ],
+      "ALFG": 0,
+      "Location": {
+        "AliasID": 12,
+        "RefType": "002419:arc_lodgestn.esp"
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 14,
+      "Name": "InitialMapMarker",
+      "Flags": [],
+      "ALFG": 0,
+      "Location": {
+        "AliasID": 12,
+        "RefType": "002418:arc_lodgestn.esp"
+      },
+      "VoiceTypes": "Null"
+    }
+  ]
+}

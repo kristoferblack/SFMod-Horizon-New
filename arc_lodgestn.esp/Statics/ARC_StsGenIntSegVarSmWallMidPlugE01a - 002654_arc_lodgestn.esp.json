@@ -1,0 +1,27 @@
+{
+  "FormKey": "002654:arc_lodgestn.esp",
+  "EditorID": "ARC_StsGenIntSegVarSmWallMidPlugE01a",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-2, -1.5, 0",
+    "Second": "-1.5185547, 1.5, 2.5097656"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "00264F:arc_lodgestn.esp"
+      ]
+    }
+  ],
+  "Model": {
+    "File": "StarStations\\Gen\\Interiors\\Plugs\\StsGenIntSegVarSmWallMidPlugE01a.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

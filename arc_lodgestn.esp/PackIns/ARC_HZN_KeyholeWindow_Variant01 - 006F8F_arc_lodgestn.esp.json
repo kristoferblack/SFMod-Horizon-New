@@ -1,0 +1,24 @@
+{
+  "FormKey": "006F8F:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 512,
+  "EditorID": "ARC_HZN_KeyholeWindow_Variant01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200"
+  ],
+  "ObjectBounds": {
+    "First": "-0.9879415, -1.8547461, -0.7279999",
+    "Second": "2.51227, 2.074746, 3.2547464"
+  },
+  "ODTY": 0.0,
+  "Cell": "006F53:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "Keywords": [
+    "00264F:arc_lodgestn.esp"
+  ],
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab"
+  ]
+}

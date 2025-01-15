@@ -1,0 +1,168 @@
+{
+  "FormKey": "006AF5:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_JumpToSun",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_JumpToSun",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "JumpToSunQuest",
+            "Object": "006AF5:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SunLocation",
+            "Object": "006AF5:arc_lodgestn.esp",
+            "Alias": 1
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ARC_SQ_HZN_Main",
+            "Object": "002D01:arc_lodgestn.esp"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "ExtraBindDataVersion": 0,
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Flags": [
+      "WarnOnAliasFillFailure"
+    ],
+    "Unused": "0x000000"
+  },
+  "UnusedConditions": [],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "ID": 1,
+      "Name": "FindStar",
+      "Flags": [
+        "AllowReuseInQuest",
+        "AllowReserved",
+        "AllowCleared",
+        "0x8000000",
+        "0x10000000"
+      ],
+      "ALFG": 0,
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "GetIsObjectTypeConditionData",
+            "FirstParameter": 155
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "149FDC:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "1210DA:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "149FDB:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "121A1A:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "121A19:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "121A18:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "1210DB:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Unknown2": 17635,
+          "Data": {
+            "MutagenObjectType": "HasKeywordConditionData",
+            "FirstParameter": "121A17:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        }
+      ],
+      "ClosestToAlias": -2
+    }
+  ],
+  "Unknown": 3
+}

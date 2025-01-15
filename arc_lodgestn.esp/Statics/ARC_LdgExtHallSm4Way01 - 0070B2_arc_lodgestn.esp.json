@@ -1,0 +1,24 @@
+{
+  "FormKey": "0070B2:arc_lodgestn.esp",
+  "EditorID": "ARC_LdgExtHallSm4Way01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-3.048164, -8.61669, -1.1158786",
+    "Second": "2.9945996, 0.00013671815, 4.282559"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "ldgexthallsm4way01-shortened.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

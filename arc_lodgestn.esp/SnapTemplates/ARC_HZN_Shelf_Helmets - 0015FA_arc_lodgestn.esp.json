@@ -1,0 +1,35 @@
+{
+  "FormKey": "0015FA:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Shelf_Helmets",
+  "FormVersion": 576,
+  "Nodes": [
+    {
+      "Node": "184E7C:Starfield.esm",
+      "Offset": "0.3, 0, 0.05",
+      "Rotation": "0, 0, 180"
+    },
+    {
+      "NodeID": 2,
+      "Node": "184E7C:Starfield.esm",
+      "Offset": "1.22, 0, 0.05",
+      "Rotation": "0, 0, 180",
+      "Unknown": 2
+    },
+    {
+      "NodeID": 1,
+      "Node": "184E7C:Starfield.esm",
+      "Offset": "0.75, 0, 0.05",
+      "Rotation": "0, 0, 180",
+      "Unknown": 1
+    },
+    {
+      "NodeID": 3,
+      "Node": "184E7C:Starfield.esm",
+      "Offset": "1.7, 0, 0.05",
+      "Rotation": "0, 0, 180",
+      "Unknown": 3
+    }
+  ],
+  "NextNodeID": 4,
+  "STPT": 0
+}

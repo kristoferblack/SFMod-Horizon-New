@@ -1,0 +1,79 @@
+{
+  "FormKey": "000ACD:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Display_Weapons_Pistols_Corner",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.4008789, -0.53808594, 0",
+    "Second": "0.63720703, 0.5, 1.0996094"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Outpost": "050FCD:Starfield.esm",
+    "Preview": "178A46:Starfield.esm"
+  },
+  "SnapTemplate": "000BA9:arc_lodgestn.esp",
+  "Components": [
+    {
+      "MutagenObjectType": "DisplayCaseComponent",
+      "Items": [
+        {
+          "DisplayFilter": "1F63E6:Starfield.esm",
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "1F63E6:Starfield.esm",
+          "Index": 1,
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "1F63E6:Starfield.esm",
+          "Index": 2,
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "1F63E6:Starfield.esm",
+          "Index": 3,
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "1F63E6:Starfield.esm",
+          "Index": 4,
+          "Unknown2": 1
+        }
+      ],
+      "DCED": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pistol Display Counter"
+  },
+  "Model": {
+    "File": "SetDressing\\Neon\\Sauvages\\SauvagesBarMainR01.nif",
+    "FLLD": "0x01000000"
+  },
+  "NativeTerminal": "1A9EC3:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "2192D5:Starfield.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0313EB:Starfield.esm",
+      "Value": 1.0
+    }
+  ],
+  "OpenSound": {
+    "Start": "ef814285-d843-8f9b-097f-714d3efc3a87"
+  },
+  "CloseSound": {
+    "Start": "3d8047f2-2e73-7648-67f4-8d92e7b7a0a4"
+  },
+  "DisplayFilter": "1F63E6:Starfield.esm"
+}

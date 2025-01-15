@@ -1,0 +1,152 @@
+{
+  "FormKey": "002407:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262148,
+  "EditorID": "ARCEyeHolding",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "NotPlayable",
+    "Compressed"
+  ],
+  "Flags": [
+    "IsInteriorCell",
+    "CantTravelFromHere",
+    "0x80000"
+  ],
+  "Lighting": {
+    "AmbientColor": "#00000000",
+    "DirectionalColor": "#00000000",
+    "FogNearColor": "#00000000",
+    "DirectionalFade": 1.0,
+    "FogPower": 1.0,
+    "FogFarColor": "#00000000",
+    "FogMax": 1.0,
+    "Unknown1": 1951,
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#00000000",
+    "ForColorHighFar": "#00000000",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0,
+    "Unknown2": -361308926
+  },
+  "LightingTemplate": "Null",
+  "WaterHeight": 3.4028235E+38,
+  "XILS": 1.0,
+  "Location": "0023EB:arc_lodgestn.esp",
+  "UnknownGroupData": 1,
+  "PersistentUnknownGroupData": 1,
+  "Persistent": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00241E:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "00A17A:Starfield.esm",
+      "AttachRef": "00241F:arc_lodgestn.esp",
+      "Position": "325.06906, 37.30537, 324.71915",
+      "Rotation": "-0.047460824, 0.12448858, 4.3470416"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "002425:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "000034:Starfield.esm",
+      "AttachRef": "00241F:arc_lodgestn.esp",
+      "Position": "307.77, 29.47, 0.5",
+      "Rotation": "-0, 0, 4.3500004"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000965:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "01DD80:Starfield.esm",
+      "AttachRef": "00241F:arc_lodgestn.esp",
+      "Position": "324.89, 18.699966, 308.8799",
+      "Rotation": "-0.029913897, 0.08199145, 4.362097"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "004DEA:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 66560,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400",
+        "0x10000"
+      ],
+      "Base": "001A05:arc_lodgestn.esp",
+      "PersistentLocation": "0023EB:arc_lodgestn.esp",
+      "Location": "0023EB:arc_lodgestn.esp",
+      "LinkedReferences": [
+        {
+          "Reference": "00241F:arc_lodgestn.esp"
+        }
+      ],
+      "IsLinkedRefTransient": true,
+      "IsActivationPoint": true,
+      "Position": "-1258.2899, -537.38, 24.38"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00241F:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "000010:Starfield.esm",
+      "Radius": 200.0,
+      "LocationRefTypes": [
+        "002418:arc_lodgestn.esp"
+      ],
+      "MapMarker": {
+        "Flags": [
+          "Visible",
+          "CanTravelTo",
+          "UseLocationName",
+          "0x10",
+          "0x80"
+        ],
+        "Name": {
+          "TargetLanguage": "English",
+          "Value": ""
+        },
+        "Type": 33,
+        "VNAM": 7,
+        "UNAM": {
+          "TargetLanguage": "English",
+          "Value": ""
+        },
+        "VISI": 0
+      },
+      "Location": "0023EB:arc_lodgestn.esp",
+      "LinkedReferences": [
+        {
+          "Reference": "00241E:arc_lodgestn.esp"
+        }
+      ],
+      "IsLinkedRefTransient": true,
+      "AttachRef": "004DEA:arc_lodgestn.esp",
+      "IsActivationPoint": true,
+      "Position": "-661.8493, -225.89078, -2.8948903E-15"
+    }
+  ],
+  "MajorFlags": [
+    "0x4",
+    "0x40000"
+  ]
+}

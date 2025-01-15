@@ -1,0 +1,23 @@
+{
+  "FormKey": "000EA4:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_OrbitalRings_InnerStrut01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.4074803, -9.6282215, -0.56999874",
+    "Second": "0.47442317, 0.81581444, 1.0251653"
+  },
+  "ODTY": 0.0,
+  "Cell": "000E3B:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

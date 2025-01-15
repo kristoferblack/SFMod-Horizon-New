@@ -1,0 +1,28 @@
+{
+  "FormKey": "000A0B:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 8192,
+  "EditorID": "ARC_PlanetGlobeSun",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x2000"
+  ],
+  "ObjectBounds": {
+    "First": "-3.3632812, -3.3125, -1.0898438",
+    "Second": "3.3632812, 3.3125, 1.2243048"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "celestia_star_01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

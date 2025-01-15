@@ -1,0 +1,56 @@
+{
+  "FormKey": "000905:arc_lodgestn.esp",
+  "EditorID": "ARC_CaptainsLocker01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.056792982, -0.2780763, -0.3244629",
+    "Second": "0.21918905, 0.2780762, 0.3076172"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "ships\\interior\\animated\\container\\characterassets\\skeleton.rig",
+      "CNAM": "ships\\interior\\animated\\container\\animations"
+    },
+    {
+      "MutagenObjectType": "EffectSequenceComponent",
+      "REFL": "0x4245544808000000040000000900000053545254A400000042475345666665637453657175656E6365466F726D436F6D706F6E656E740075704D61700045666665637453657175656E63654D61700053657175656E6365730070506172656E74466F726D0045666665637453657175656E63654D61704D657461646174610054696D656C696E65537461727454696D650054696D656C696E65556E697473506572506978656C004D61704D65746164617461004D6574616461746100545950450400000003000000434C41533C0000002500000000000000000004003700000004FFFFFF080030004100000005FFFFFF480008008F0000004D000000500008009B00000004FFFFFF58005800434C4153180000000000000000000000000001001F00000005FFFFFF48000800434C4153240000004D00000000000000000002006700000011FFFFFF000004007900000011FFFFFF040004004F424A541800000000000000250000000DFFFFFFC1801800000000000000803F4D4150430C00000001FFFFFF01FFFFFF000000004D4150430C00000001FFFFFF01FFFFFF00000000"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Captain's Locker"
+  },
+  "Model": {
+    "File": "Ships\\Interior\\Animated\\Container\\CaptainsContainer01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "184462:Starfield.esm"
+  ],
+  "ForcedLocations": [
+    "2B565B:Starfield.esm"
+  ],
+  "NativeTerminal": "1A9EC3:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "00033D:Starfield.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002DC:Starfield.esm",
+      "Value": 10000.0
+    }
+  ],
+  "OpenSound": {
+    "Start": "244a4cdd-d837-2070-e8c2-9310e5b9c88f"
+  },
+  "CloseSound": {
+    "Start": "2fcb4348-a0ee-a4cb-86b6-b0aaaadf45ba"
+  }
+}

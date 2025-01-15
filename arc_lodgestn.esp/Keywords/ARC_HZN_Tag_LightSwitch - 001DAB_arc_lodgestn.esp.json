@@ -1,0 +1,9 @@
+{
+  "FormKey": "001DAB:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Tag_LightSwitch",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Add this keyword to light switch activators to properly change their activator text from generic to \"Light Switch\"",
+  "Type": "None",
+  "FNAM": "0x00000000"
+}

@@ -1,0 +1,76 @@
+{
+  "FormKey": "008686:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "ARC_LGT_Gobo_Spot_SS_25K_AbstractLinearDotMatrix",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x80"
+  ],
+  "ObjectBounds": {
+    "First": "-0.19995116, -0.1027832, -0.1027832",
+    "Second": "0.11041258, 0.1027832, 0.10278321"
+  },
+  "Components": [
+    {
+      "MutagenObjectType": "ContactShadowComponent",
+      "Items": [
+        {
+          "Unknown1": 0.009,
+          "Unknown2": 3.0,
+          "Unknown3": 10.0,
+          "Unknown4": 0.2,
+          "Unknown5": 0.06
+        }
+      ]
+    }
+  ],
+  "Model": {
+    "FLLD": "0x01000000"
+  },
+  "Time": -1,
+  "Radius": 3.0,
+  "Color": "#00FFFFFF",
+  "Flags": [
+    "0x1",
+    "UsePbrValue"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 45.0,
+  "NearClip": 0.1,
+  "PbrLightTemperatureK": 5200,
+  "PbrLuminousPowerLm": 25000,
+  "Type": "ShadowSpotlight",
+  "AdaptiveLightEv100Min": -4.0,
+  "AdaptiveLightEv100Max": 14.0,
+  "RadiusFalloutExponent": 4.0,
+  "Gobo": "Data\\Textures\\effects\\gobos\\lgt_gobo_abstractlineardotmatrix_color.DDS",
+  "Barndoors": {
+    "Right": 1.0,
+    "Top": 1.0,
+    "FalloffIntensity": 100.0,
+    "HasFalloff": true,
+    "HasBarndoor": true
+  },
+  "Roundness": {
+    "Falloff": 1.0,
+    "UsesRoundness": true
+  },
+  "GoboData": {
+    "RotationPivotU": 0.5,
+    "RotationPivotV": 0.5,
+    "StaticScaleU": 4.0,
+    "StaticScaleV": 1.0,
+    "ScrollSpeedU": 0.2,
+    "IsAnimated": true
+  },
+  "Layer": "15",
+  "AreaLight": {
+    "Width": 1.0,
+    "Height": 1.0,
+    "Radius": 1.0
+  },
+  "VolumetricLightIntensityScale": 1.0,
+  "MajorFlags": [
+    "0x80"
+  ]
+}

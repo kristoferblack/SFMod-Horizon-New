@@ -1,0 +1,29 @@
+{
+  "FormKey": "0049BB:arc_lodgestn.esp",
+  "EditorID": "ARC_SFBGS001_AnimHelper_MourningDevice_Screen01_FireButton01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.11022949, -0.10638428, -0.12976067",
+    "Second": "0.10522461, 0.14453502, 0.15014656"
+  },
+  "ODTY": 0.0,
+  "XALG": "0x0004000000000000",
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "Items\\DLC001\\MourningDevice\\FireButton\\CharacterAssets\\Skeleton.rig",
+      "CNAM": "Items\\DLC001\\MourningDevice\\FireButton\\Animations"
+    }
+  ],
+  "Model": {
+    "File": "Items\\DLC001\\MourningDevice\\firebutton\\SFBGS001_MourningDevice_FiringControl01_FireButton01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "388432:Starfield.esm"
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "ActivationAngle": 360
+}

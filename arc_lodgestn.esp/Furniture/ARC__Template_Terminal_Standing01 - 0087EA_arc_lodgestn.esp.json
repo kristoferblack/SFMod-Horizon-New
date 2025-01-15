@@ -1,0 +1,70 @@
+{
+  "FormKey": "0087EA:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 134218880,
+  "EditorID": "ARC__Template_Terminal_Standing01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x80",
+    "0x400",
+    "0x8000000"
+  ],
+  "ObjectBounds": {
+    "First": "-0.34999055, -0.2007668, 1.0498534",
+    "Second": "0.2999118, 0.07141118, 1.4971191"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "setdressing\\terminals\\terminalactivatora01\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\terminals\\terminalactivatora01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Terminal"
+  },
+  "Model": {
+    "File": "SetDressing\\Terminals\\TerminalActivatorA01\\TerminalActivatorA01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "25E8DE:Starfield.esm",
+    "1CC206:Starfield.esm",
+    "12FD88:Starfield.esm",
+    "12F848:Starfield.esm",
+    "0B799F:Starfield.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "Flags": [],
+  "JNAM": "0x6801",
+  "MarkerFlags": "1073741825",
+  "GNAM": "0x6801",
+  "UsesSkill": "88",
+  "MarkerModel": "markers/furnituremarkers\\furn_human_standingterminal.nif",
+  "MarkerParameters": [
+    {
+      "Offset": "0, -0.19999999, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFFFFFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "IsPerch",
+    "0x400",
+    "0x8000000"
+  ]
+}

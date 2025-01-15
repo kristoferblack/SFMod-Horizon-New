@@ -1,0 +1,54 @@
+{
+  "FormKey": "0013CC:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_DisplayCase_End01a",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-1.1054688, -0.5102539, 0",
+    "Second": "0, 0.5097656, 2.9980469"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Outpost": "1A7754:Starfield.esm"
+  },
+  "SnapTemplate": "3571E8:Starfield.esm",
+  "Components": [
+    {
+      "MutagenObjectType": "DisplayCaseComponent",
+      "Items": [
+        {
+          "DisplayFilter": "11A3B5:Starfield.esm",
+          "Unknown2": 1
+        }
+      ],
+      "DCED": [
+        0
+      ]
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Display Case"
+  },
+  "Model": {
+    "File": "setdressing/displays/genmoddisplaycase\\genmoddisplaycase_end01a.nif",
+    "FLLD": "0x01000000"
+  },
+  "NativeTerminal": "1A9EC3:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "2192D5:Starfield.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0313EB:Starfield.esm",
+      "Value": 1.0
+    }
+  ],
+  "OpenSound": {
+    "Start": "ef814285-d843-8f9b-097f-714d3efc3a87"
+  },
+  "CloseSound": {
+    "Start": "3d8047f2-2e73-7648-67f4-8d92e7b7a0a4"
+  },
+  "DisplayFilter": "11A3B5:Starfield.esm"
+}

@@ -1,0 +1,12 @@
+{
+  "FormKey": "006D38:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Swap_Padding_BlueBright",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Type": "52",
+  "FNAM": "0x00000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wall Padding - Blue Bright"
+  }
+}

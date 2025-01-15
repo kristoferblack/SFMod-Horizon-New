@@ -1,0 +1,28 @@
+{
+  "FormKey": "0026A8:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_WallPadding_3x3_DONOTUSE",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.28672785, -0.041289784, -0.01166565",
+    "Second": "1.6909833, 0.0013715252, 3.0116656"
+  },
+  "ODTY": 0.0,
+  "Filter": "ARC/Wall_Padding\\",
+  "Cell": "0026A9:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ARC Wall Padding"
+  },
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

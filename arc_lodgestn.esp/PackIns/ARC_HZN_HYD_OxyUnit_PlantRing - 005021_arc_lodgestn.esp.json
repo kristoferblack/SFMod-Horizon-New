@@ -1,0 +1,23 @@
+{
+  "FormKey": "005021:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_HYD_OxyUnit_PlantRing",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.39960936, -0.39960936, -0.17942375",
+    "Second": "0.39960936, 0.39960936, 0.23989488"
+  },
+  "ODTY": 0.0,
+  "Cell": "005015:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

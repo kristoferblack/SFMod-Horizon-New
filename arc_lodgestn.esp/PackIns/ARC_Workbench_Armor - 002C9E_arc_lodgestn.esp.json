@@ -1,0 +1,27 @@
+{
+  "FormKey": "002C9E:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_Workbench_Armor",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.5, 0, 0",
+    "Second": "0.5, 1, 1.2188718"
+  },
+  "ODTY": 0.0,
+  "Cell": "002C73:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ARC Armor Workbench"
+  },
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

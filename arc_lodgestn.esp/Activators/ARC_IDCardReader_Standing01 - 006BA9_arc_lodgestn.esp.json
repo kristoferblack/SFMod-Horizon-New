@@ -1,0 +1,75 @@
+{
+  "FormKey": "006BA9:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 536870912,
+  "EditorID": "ARC_IDCardReader_Standing01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x20000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "idcardreader",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IDCardReaderFailMissingPrereqMessage",
+            "Object": "06AA68:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IDCardReaderFailMissingCardMessage",
+            "Object": "170A1F:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IDCardReaderNotRespondingMessage",
+            "Object": "134511:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LinkIDReader",
+            "Object": "17C063:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IDCardReaderSuccessMessage",
+            "Object": "110F06:Starfield.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-0.17541504, -0.30021968, 1.3030208",
+    "Second": "0.17541504, 0.00015254975, 1.6877441"
+  },
+  "ODTY": 0.0,
+  "SnapTemplate": "08AE5C:Starfield.esm",
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "setdressing\\animated\\switchactivators\\idcardreader_standing01\\characterassets\\skeleton.rig",
+      "CNAM": "ARC_Vault\\setdressing\\animated\\switchactivators\\idcardreader_standing01\\animations"
+    },
+    {
+      "MutagenObjectType": "EffectSequenceComponent",
+      "REFL": "0x4245544808000000040000000900000053545254A400000042475345666665637453657175656E6365466F726D436F6D706F6E656E740075704D61700045666665637453657175656E63654D61700053657175656E6365730070506172656E74466F726D0045666665637453657175656E63654D61704D657461646174610054696D656C696E65537461727454696D650054696D656C696E65556E697473506572506978656C004D61704D65746164617461004D6574616461746100545950450400000003000000434C41533C0000002500000000000000000004003700000004FFFFFF080030004100000005FFFFFF480008008F0000004D000000500008009B00000004FFFFFF58005800434C4153180000000000000000000000000001001F00000005FFFFFF48000800434C4153240000004D00000000000000000002006700000011FFFFFF000004007900000011FFFFFF040004004F424A541800000000000000250000000DFFFFFFB8142E00000000000000803F4D4150430C00000001FFFFFF01FFFFFF000000004D4150430C00000001FFFFFF01FFFFFF00000000"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "ID Card Reader"
+  },
+  "Model": {
+    "File": "SetDressing/Animated/SwitchActivators/IDCardReader_Standing01/IDCardReader_Standing01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "ActivationAngle": 360,
+  "MajorFlags": [
+    "ChildCanUse"
+  ]
+}

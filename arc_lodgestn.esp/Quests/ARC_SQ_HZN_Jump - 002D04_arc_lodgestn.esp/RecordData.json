@@ -1,0 +1,97 @@
+{
+  "FormKey": "002D04:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_Jump",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_Jump",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CreatedTargetMarker",
+            "Object": "002D04:arc_lodgestn.esp",
+            "Alias": 2
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "ExtraBindDataVersion": 0,
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Unused": "0x000000"
+  },
+  "UnusedConditions": [],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "Name": "TargetLocation",
+      "Flags": [
+        "AllowReuseInQuest",
+        "AllowReserved",
+        "AllowCleared",
+        "ExternalAliasLinked"
+      ],
+      "ALFG": 0,
+      "ExternalAliasLocation": {
+        "Quest": "002D01:arc_lodgestn.esp",
+        "AliasID": 0
+      }
+    },
+    {
+      "MutagenObjectType": "QuestCollectionAlias",
+      "Collection": [
+        {
+          "ID": 1,
+          "ReferenceAlias": {
+            "ID": 1,
+            "Name": "CreatedTargetCell",
+            "Flags": [
+              "AllowReuseInQuest",
+              "AllowDead",
+              "AllowDisabled",
+              "AllowReserved",
+              "CreateRefTemp"
+            ],
+            "ALFG": 0,
+            "CreateReferenceToObject": {
+              "Object": "002440:arc_lodgestn.esp",
+              "Level": "4"
+            },
+            "VoiceTypes": "Null"
+          }
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 2,
+      "Name": "CreatedTargetMarker",
+      "Flags": [
+        "AllowReuseInQuest",
+        "AllowDead",
+        "AllowDisabled",
+        "AllowReserved"
+      ],
+      "ALFG": 0,
+      "ReferenceCollectionAliasID": 1,
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "GetIsIDConditionData",
+            "FirstParameter": "000010:Starfield.esm"
+          },
+          "ComparisonValue": 1.0
+        }
+      ],
+      "VoiceTypes": "Null"
+    }
+  ]
+}

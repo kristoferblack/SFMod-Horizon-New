@@ -1,0 +1,13 @@
+{
+  "FormKey": "006EB2:arc_lodgestn.esp",
+  "EditorID": "ARC_Announcer_PowerUp",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.6015625, -0.55078125, -0.6015625",
+    "Second": "0.6015625, 0.71972656, 0.6015625"
+  },
+  "ODTY": 0.0,
+  "SMLS": {
+    "Start": "6a834181-2492-54ca-e35e-ebc0f7a949a1"
+  }
+}

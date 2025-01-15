@@ -1,0 +1,27 @@
+{
+  "FormKey": "002782:arc_lodgestn.esp",
+  "EditorID": "ARC_Stroud_PanelPadding_02",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.42041016, 0.00021362305, -0.27441406",
+    "Second": "0.4284668, 0.032348633, 0.27563477"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "006D38:arc_lodgestn.esp"
+      ]
+    }
+  ],
+  "Model": {
+    "File": "Ships\\Interior\\Stroud\\Stroud_PanelPadding_01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

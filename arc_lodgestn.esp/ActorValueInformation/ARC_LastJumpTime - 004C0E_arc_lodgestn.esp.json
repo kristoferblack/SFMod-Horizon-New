@@ -1,0 +1,14 @@
+{
+  "FormKey": "004C0E:arc_lodgestn.esp",
+  "EditorID": "ARC_LastJumpTime",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Last Jump Time"
+  },
+  "DefaultValue": 0.0,
+  "Flags": [
+    "DefaultToZero"
+  ],
+  "Type": "Variable"
+}

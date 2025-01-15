@@ -1,0 +1,13 @@
+{
+  "FormKey": "00264F:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Swap_PortholeWindow",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Type": "52",
+  "FNAM": "0x00000000",
+  "ENAM": "Porthole Window Swap",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Porthole Window Swap"
+  }
+}

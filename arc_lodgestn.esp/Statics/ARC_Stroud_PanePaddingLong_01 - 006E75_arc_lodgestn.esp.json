@@ -1,0 +1,28 @@
+{
+  "FormKey": "006E75:arc_lodgestn.esp",
+  "EditorID": "ARC_Stroud_PanePaddingLong_01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "3.3535156, -1.2363281, 1.0654297",
+    "Second": "3.4003906, 1.2578125, 1.8798828"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "1460FF:Starfield.esm",
+        "006D3B:arc_lodgestn.esp"
+      ]
+    }
+  ],
+  "Model": {
+    "File": "Ships\\Gen\\Interiors\\AddOn\\Stroud\\ShpStroudIntAddOn_PanelA02.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

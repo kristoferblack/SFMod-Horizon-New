@@ -1,0 +1,19 @@
+{
+  "FormKey": "00299F:arc_lodgestn.esp",
+  "EditorID": "JumpScene",
+  "FormVersion": 576,
+  "Flags": [
+    "BeginOnQuestStart"
+  ],
+  "Phases": [
+    {
+      "Name": "Jump Start",
+      "EditorWidth": 350
+    }
+  ],
+  "Quest": "006AF5:arc_lodgestn.esp",
+  "LastActionIndex": 0,
+  "VNAM": "0x0300000003000000030000000300000003000000",
+  "BOLV": "[]",
+  "Index": 0
+}

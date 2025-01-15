@@ -1,0 +1,31 @@
+{
+  "FormKey": "00548B:arc_lodgestn.esp",
+  "EditorID": "ARC_CommRadarDish02_Top",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-23.759947, -24, -0.9501953",
+    "Second": "23.759945, 24, 23.245691"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "1F9CD2:Starfield.esm",
+        "32BF54:Starfield.esm",
+        "1E9A80:Starfield.esm",
+        "19D6B0:Starfield.esm",
+        "2E57FA:Starfield.esm"
+      ]
+    }
+  ],
+  "Model": {
+    "File": "commradardish02_top-nobeams.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

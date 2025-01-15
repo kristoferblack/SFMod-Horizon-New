@@ -1,0 +1,14 @@
+{
+  "FormKey": "004BCA:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_HYD_OxyUnit_Dbl01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "0, -2.044677, -0.55794173",
+    "Second": "3.051146, 0.925153, 0.567554"
+  },
+  "ODTY": 0.0,
+  "Cell": "004B34:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": []
+}

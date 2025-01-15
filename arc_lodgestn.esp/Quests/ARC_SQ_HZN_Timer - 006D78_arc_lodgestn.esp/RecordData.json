@@ -1,0 +1,16 @@
+{
+  "FormKey": "006D78:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_Timer",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Orbital Jump Timer"
+  },
+  "Data": {
+    "Unused": "0x000000"
+  },
+  "QuestType": "047600:Starfield.esm",
+  "QuestTimeLimit": "006D79:arc_lodgestn.esp",
+  "UnusedConditions": [],
+  "Aliases": []
+}

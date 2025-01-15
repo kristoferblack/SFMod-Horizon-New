@@ -1,0 +1,40 @@
+{
+  "FormKey": "00183D:arc_lodgestn.esp",
+  "EditorID": "ARC_SQ_HZN_Follower",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_Follower",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Alias_StationShipRef",
+            "Object": "002D01:arc_lodgestn.esp",
+            "Alias": 2
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Station",
+            "Object": "004DEA:arc_lodgestn.esp"
+          }
+        ]
+      }
+    ],
+    "Versioning": [
+      "Break0"
+    ],
+    "ExtraBindDataVersion": 0,
+    "Script": {
+      "Name": ""
+    }
+  },
+  "Data": {
+    "Flags": [
+      "WarnOnAliasFillFailure"
+    ],
+    "Unused": "0x000000"
+  },
+  "UnusedConditions": [],
+  "Aliases": []
+}

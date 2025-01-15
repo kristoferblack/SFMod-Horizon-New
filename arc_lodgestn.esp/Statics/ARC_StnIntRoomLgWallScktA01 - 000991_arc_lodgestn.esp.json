@@ -1,0 +1,24 @@
+{
+  "FormKey": "000991:arc_lodgestn.esp",
+  "EditorID": "ARC_StnIntRoomLgWallScktA01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-3.597715, -9.000254, -0.008630991",
+    "Second": "3.5975976, -7.939707, 2.999991"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "stnintroomlgwallsckta01-nohandles.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

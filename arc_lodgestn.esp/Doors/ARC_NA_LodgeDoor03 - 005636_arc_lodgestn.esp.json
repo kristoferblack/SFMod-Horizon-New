@@ -1,0 +1,38 @@
+{
+  "FormKey": "005636:arc_lodgestn.esp",
+  "EditorID": "ARC_NA_LodgeDoor03",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.987429, 0.009399414, -0.00039231777",
+    "Second": "1.0125586, 0.07546875, 2.3003888"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "Data/animations/meshes/architecture/generic/elevators/genericelevator/animated/doors/elvgen_exsm_doorouter01/characterassets/skeleton.rig",
+      "CNAM": "architecture\\city\\newatlantis\\lodge\\na_lodgedoor02\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door"
+  },
+  "Model": {
+    "File": "Architecture\\City\\NewAtlantis\\Lodge\\NA_LodgeDoor03.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "127DD3:Starfield.esm"
+  ],
+  "NativeTerminal": "227D93:Starfield.esm",
+  "OpenSound": {
+    "Start": "4624420a-ddfc-ad5b-1495-20baff527485"
+  },
+  "CloseSound": {
+    "Start": "e9cd4173-4f3e-3427-4467-ba102f2989bc"
+  },
+  "DEVT": "0x01000000",
+  "ANAM": "0x02000000"
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "0088CD:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_Mainframe_Ceiling_Beam",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.24943405, -3.3187146, -0.52556616",
+    "Second": "0.24943303, 0.5119894, 0.86553204"
+  },
+  "ODTY": 0.0,
+  "Cell": "0088C6:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

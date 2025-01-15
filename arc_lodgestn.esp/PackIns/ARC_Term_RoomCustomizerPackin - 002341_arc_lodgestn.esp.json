@@ -1,0 +1,21 @@
+{
+  "FormKey": "002341:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 512,
+  "EditorID": "ARC_Term_RoomCustomizerPackin",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200"
+  ],
+  "ObjectBounds": {
+    "First": "-0.34999055, -0.2007668, 0.9908105",
+    "Second": "0.30482346, 0.19306064, 1.5491104"
+  },
+  "ODTY": 0.0,
+  "Cell": "0022CD:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "FormKey": "002762:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Swap_PortholeWindow_Green",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Swaps wall padding to white instead of default grey.",
+  "Type": "52",
+  "FNAM": "0x00000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Porthole Window - Black"
+  }
+}

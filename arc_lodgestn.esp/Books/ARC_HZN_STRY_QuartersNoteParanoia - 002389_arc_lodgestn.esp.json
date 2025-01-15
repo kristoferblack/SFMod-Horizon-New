@@ -1,0 +1,63 @@
+{
+  "FormKey": "002389:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_STRY_QuartersNoteParanoia",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.08850098, -0.06524568, -0.00024414062",
+    "Second": "0.0881958, 0.06524748, 0.021881104"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Inventory": "0162A7:Starfield.esm"
+  },
+  "XALG": "0x0800000000000000",
+  "Components": [
+    {
+      "MutagenObjectType": "LodOwnerComponent",
+      "REFL": "0x4245544808000000040000000B000000535452540C0100004247534C6F644F776E6572436F6D706F6E656E740053657474696E677354656D706C617465004D6573684C4F4444697374616E63654F7665727269646500456E61626C6564004261736544697374616E6365004F766572726964654D6573684C4F4444697374616E636500436F6E666967757261626C654C4F44446174613C332C20333E004D6573684F7665727269646573004F766572726964654C6576656C436F756E7400446573697265644C4F444C6576656C436F756E74004D6573684C4F447300436F6E666967757261626C654C4F44446174613C342C20343E0044697374616E744C4F4473004C4F444D6573684F7665727269646573004D65736846696C654F7665727269646500545950450400000005000000434C41533C000000C400000000000000000004003E00000010FFFFFF080001008500000003FFFFFF180020009300000010FFFFFF38000100A60000000DFFFFFF3C000400434C4153240000002600000000000000000002003E00000010FFFFFF080001004600000011FFFFFF0C000400434C41533C0000000000000000000000000004001500000002FFFFFF48000800530000002600000050001000BB0000006B00000060003800DE000000C400000098004000434C41533C0000006B00000000000000000004003E00000010FFFFFF080001008500000003FFFFFF180018009300000010FFFFFF30000100A60000000DFFFFFF34000400434C415318000000EA0000000000000000000100FB00000002FFFFFF000008004F424A5421000000000000000A00526564756374696F6E0000000000000000030000000000040000004C49535411000000EA000000030000000100000100000100004C49535414000000EA00000004000000010000010000010000010000"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Personal Log  R. Linden"
+  },
+  "Model": {
+    "File": "Items\\DataSlate\\DataSlate01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Had another meeting with Dr. Connelly today. She's still going on about those 'whispers' and seeing things that no one else can see. I tried to tell her it's the isolation, maybe sleep deprivation, but she won't hear it. She's always been a bit on edge, but this place seems to amplify it. I suggested she take some time off his shift rotation, but she just stared at me like I was speaking in riddles.\r\n\r\n[Data intact] ...I don't hear whispers, nor do I see marks on my skin or strange lights in the corridors. If anything, I think the station's unusual jumps are the only thing truly odd here. No one's been able to identify the jump pattern, but I'd chalk that up to system failure or random anomalies before attributing it to anything else. I feel like I'm the only one staying grounded.\r\n\r\nRaines and the others keep looking at me sideways, like I'm the one who's out of place for not buying into the paranoia. The way Connelly talks, you'd think the walls are closing in or something. Truth is, I'm more concerned about our dwindling supplies and whether we'll get a resupply anytime soon. We're equipped for emergencies, but I wasn't expecting us to be out this far for this long.\r\n\r\n[Data intact] ...rest of the crew seems to be giving in to these fears more and more. Some of them hardly leave their quarters except for shift rotations. I think a few are just following Connelly's lead. She's got that authority, being in charge of medical and all. But just because she's the medic doesn't mean she's infallible. Stress gets to all of us differently, I suppose.\r\n\r\nAs for me, I'll keep doing my job until the next jump. Maybe it'll bring us closer to known space, or maybe someone will catch wind of our signal. Either way, someone has to stay rational here. This station it's just a big metal box with some faulty wiring and an unpredictable jump drive. That's all it is.\r\n\r\nAnyway -- I'm going to go check on things in the Engineering hab. I found my security card.. was worried it was gone for good."
+  },
+  "PickupSound": {
+    "Start": "3ab34823-87d6-d2c0-6fc0-21a73d163797"
+  },
+  "DropdownSound": {
+    "Start": "6c474054-5b00-4ba2-302a-3ac846a9f190"
+  },
+  "Keywords": [
+    "1FC86C:Starfield.esm",
+    "100557:Starfield.esm"
+  ],
+  "Flags": [
+    "0x20"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "DNAMUnknown": 1,
+  "CNAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ENAM": {
+    "TargetLanguage": "English",
+    "Value": "Personal Log -- Technician R. Linden"
+  },
+  "FNAM": {
+    "TargetLanguage": "English",
+    "Value": "Personal Reflection -- Cycle 42"
+  },
+  "InventoryArt": "0C64CD:Starfield.esm"
+}

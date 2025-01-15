@@ -1,0 +1,44 @@
+{
+  "FormKey": "000926:arc_lodgestn.esp",
+  "EditorID": "ARC_GravDrivePrototype_Door01",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "NASAGravDriveDoorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MQ301",
+            "Object": "2A8001:Starfield.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-0.16589361, -1.6816407, -1.6816406",
+    "Second": "0.024414062, 1.6816405, 1.6816406"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "setdressing\\nasa_gravdriveprototype\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\nasa_gravdriveprototype\\animations"
+    }
+  ],
+  "Model": {
+    "File": "SetDressing\\Nasa_GravDrivePrototype\\LC017NASA_GravDrivePrototype_Door01.nif",
+    "FLLD": "0x01000000"
+  },
+  "OpenSound": {
+    "Start": "fd8646b6-6fd3-f400-5ffd-23c5daf1e7ae"
+  },
+  "CloseSound": {
+    "Start": "6ab94653-6d23-8977-9c3a-68e58c4ef0a1"
+  },
+  "DEVT": "0x01000000",
+  "ANAM": "0x02000000"
+}

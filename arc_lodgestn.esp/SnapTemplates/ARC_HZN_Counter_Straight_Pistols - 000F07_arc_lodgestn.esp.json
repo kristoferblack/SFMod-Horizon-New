@@ -1,0 +1,70 @@
+{
+  "FormKey": "000F07:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Counter_Straight_Pistols",
+  "FormVersion": 576,
+  "Nodes": [
+    {
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "0.25, 0.25, 1.12",
+      "Rotation": "0, 72, 90",
+      "Unknown": 2
+    },
+    {
+      "NodeID": 11,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "0.25, 0, 1.05",
+      "Rotation": "0, 72, 90",
+      "Unknown": 5
+    },
+    {
+      "NodeID": 9,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.35, -0.25, 0.96",
+      "Rotation": "0, 72, 90",
+      "Unknown": 6
+    },
+    {
+      "NodeID": 6,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.35, 0.25, 1.12",
+      "Rotation": "0, 72, 90"
+    },
+    {
+      "NodeID": 13,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.05, -0.25, 0.96",
+      "Rotation": "0, 72, 90",
+      "Unknown": 7
+    },
+    {
+      "NodeID": 10,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.05, 0, 1.05",
+      "Rotation": "0, 72, 90",
+      "Unknown": 4
+    },
+    {
+      "NodeID": 8,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.35, 0, 1.05",
+      "Rotation": "0, 72, 90",
+      "Unknown": 3
+    },
+    {
+      "NodeID": 12,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "0.25, -0.25, 0.96",
+      "Rotation": "0, 72, 90",
+      "Unknown": 8
+    },
+    {
+      "NodeID": 7,
+      "Node": "1F6FC0:Starfield.esm",
+      "Offset": "-0.05, 0.25, 1.12",
+      "Rotation": "0, 72, 90",
+      "Unknown": 1
+    }
+  ],
+  "NextNodeID": 14,
+  "STPT": 0
+}

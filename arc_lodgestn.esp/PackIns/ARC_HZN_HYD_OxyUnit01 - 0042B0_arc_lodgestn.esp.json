@@ -1,0 +1,19 @@
+{
+  "FormKey": "0042B0:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_HYD_OxyUnit01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-8.215655E-15, -2.1805234, -0.5087501",
+    "Second": "3.0199993, 0.78453475, 0.5087589"
+  },
+  "ODTY": 0.0,
+  "Filter": "ARC\\",
+  "Cell": "0041DA:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x08000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hydroponics - Oxygen Bay Unit 1 3x3"
+  }
+}

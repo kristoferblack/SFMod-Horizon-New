@@ -1,0 +1,12 @@
+{
+  "FormKey": "004FF9:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "EditorID": "HydroponicsGlass",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x8000000"
+  ],
+  "Parent": "002462:arc_lodgestn.esp",
+  "SurfaceColor": "#00FF0606",
+  "LODB": 0
+}

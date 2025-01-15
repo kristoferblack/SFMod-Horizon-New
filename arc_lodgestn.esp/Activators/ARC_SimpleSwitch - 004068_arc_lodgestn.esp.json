@@ -1,0 +1,29 @@
+{
+  "FormKey": "004068:arc_lodgestn.esp",
+  "EditorID": "ARC_SimpleSwitch",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.0814209, -0.03801652, -0.08459473",
+    "Second": "0.0814209, 0, 0.08441162"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "setdressing\\galbank_vaultcontrol\\vaultlever01\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\galbank_vaultcontrol\\vaultlever01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Switch"
+  },
+  "Model": {
+    "File": "SetDressing/DLC001/VortexCore_ControlPanel/SFBGS001_VortexCore_Lever01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "ActivationAngle": 360
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "001177:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_DoorFrameCover2",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-1.3191111, -0.2098694, -0.1872995",
+    "Second": "1.3210803, 0.20183316, 2.4508886"
+  },
+  "ODTY": 0.0,
+  "Cell": "001165:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

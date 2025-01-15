@@ -1,0 +1,116 @@
+{
+  "FormKey": "002D37:arc_lodgestn.esp",
+  "EditorID": "ARC_TERM_Library",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "ARC_Vault:Fragments:Terminals:TERM_ARC_TERM_Library_02002D37",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SolarSystemMarker",
+            "Object": "002D31:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ARC_SQ_HZN_Armillary",
+            "Object": "004782:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ArmillaryMarker",
+            "Object": "002D33:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HologramLastState",
+            "Object": "002D32:arc_lodgestn.esp"
+          }
+        ]
+      },
+      "Fragments": [
+        {
+          "FragmentIndex": 2,
+          "Unknown2": 1,
+          "ScriptName": "ARC_Vault:Fragments:Terminals:TERM_ARC_TERM_Library_02002D37",
+          "FragmentName": "Fragment_TerminalMenu_02"
+        },
+        {
+          "FragmentIndex": 1,
+          "Unknown2": 1,
+          "ScriptName": "ARC_Vault:Fragments:Terminals:TERM_ARC_TERM_Library_02002D37",
+          "FragmentName": "Fragment_TerminalMenu_01"
+        }
+      ]
+    }
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Library Terminal"
+  },
+  "ShowBodyText": "Document",
+  "MenuButtonStyle": [
+    "CanBeDesktop"
+  ],
+  "Style": "Kiosk",
+  "INAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Welcome to the Library.\r\n\r\nPlease choose what type of simulation you'd like the armillary holographic projector to simulate."
+      },
+      "UseTemplatedText": false
+    }
+  ],
+  "MenuItems": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Armillary"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 1,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "The display has been set to show the Armillary. "
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Solar System"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 2,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "The display has been set to solar system diorama."
+        }
+      }
+    }
+  ]
+}

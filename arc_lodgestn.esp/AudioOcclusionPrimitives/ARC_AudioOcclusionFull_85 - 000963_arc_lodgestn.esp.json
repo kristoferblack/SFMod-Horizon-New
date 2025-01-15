@@ -1,0 +1,12 @@
+{
+  "FormKey": "000963:arc_lodgestn.esp",
+  "EditorID": "ARC_AudioOcclusionFull_85",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-8.9453125, -8.9453125, -6.0625",
+    "Second": "8.9453125, 8.9453125, 6.0625"
+  },
+  "ODTY": 0.0,
+  "OBSV": 0.0,
+  "OCCV": 1.0
+}

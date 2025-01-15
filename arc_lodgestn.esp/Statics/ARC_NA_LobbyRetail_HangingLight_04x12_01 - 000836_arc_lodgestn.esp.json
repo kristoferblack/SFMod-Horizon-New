@@ -1,0 +1,24 @@
+{
+  "FormKey": "000836:arc_lodgestn.esp",
+  "EditorID": "ARC_NA_LobbyRetail_HangingLight_04x12_01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-6.0507812, -1.5498047, 4.0390625",
+    "Second": "5.0507812, 2.0507812, 4.109375"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "NA_LobbyRetail_HangingLight_norods.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

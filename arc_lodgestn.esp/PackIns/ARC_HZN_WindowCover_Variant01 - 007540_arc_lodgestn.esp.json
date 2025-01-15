@@ -1,0 +1,23 @@
+{
+  "FormKey": "007540:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_WindowCover_Variant01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-2.252801, -0.148447, -0.054391272",
+    "Second": "2.0760047, 0.1473429, 2.9722586"
+  },
+  "ODTY": 0.0,
+  "Cell": "007520:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

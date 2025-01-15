@@ -1,0 +1,23 @@
+{
+  "FormKey": "00868F:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_Core_Pipe_Variant03",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-2.1426144, -0.17200473, -0.6254473",
+    "Second": "2.1189651, 0.11125745, 2.0861177"
+  },
+  "ODTY": 0.0,
+  "Cell": "008690:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

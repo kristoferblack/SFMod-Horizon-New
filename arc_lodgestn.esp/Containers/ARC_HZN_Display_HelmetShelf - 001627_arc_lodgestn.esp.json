@@ -1,0 +1,56 @@
+{
+  "FormKey": "001627:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Display_HelmetShelf",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "0, -0.37060547, -0.050048828",
+    "Second": "2, 0.3623572, 0.050048828"
+  },
+  "ODTY": 0.0,
+  "SnapTemplate": "0015FA:arc_lodgestn.esp",
+  "Components": [
+    {
+      "MutagenObjectType": "DisplayCaseComponent",
+      "Items": [
+        {
+          "DisplayFilter": "184E7D:Starfield.esm",
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "184E7D:Starfield.esm",
+          "Index": 1,
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "184E7D:Starfield.esm",
+          "Index": 2,
+          "Unknown2": 1
+        },
+        {
+          "DisplayFilter": "184E7D:Starfield.esm",
+          "Index": 3,
+          "Unknown2": 1
+        }
+      ],
+      "DCED": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Helmet Shelf"
+  },
+  "Model": {
+    "File": "SetDressing\\Displays\\GenModDisplaycase\\GenModDisplayCase_ShelfStr01b.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "1EDDD9:Starfield.esm"
+  ],
+  "NativeTerminal": "1A9EC3:Starfield.esm",
+  "DisplayFilter": "184E7D:Starfield.esm"
+}

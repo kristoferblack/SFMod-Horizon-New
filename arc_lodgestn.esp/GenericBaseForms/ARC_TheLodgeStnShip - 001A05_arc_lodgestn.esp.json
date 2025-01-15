@@ -1,0 +1,344 @@
+{
+  "FormKey": "001A05:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "ARC_TheLodgeStnShip",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "arc_vault:arc_sq_hzn_station",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ARC_SQ_HZN_Follower",
+            "Object": "00183D:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "InteriorStationCell",
+            "Object": "000904:arc_lodgestn.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SQ_PlayerShip",
+            "Object": "0174A2:Starfield.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-46.54205, -46.542053, -129.1146",
+    "Second": "46.542053, 46.542046, 659.91235"
+  },
+  "ODTY": 0.0,
+  "ObjectPlacementDefaults": {
+    "Unknown5": 3E-45,
+    "Unknown6": 1.0,
+    "Unknown14": 1.0,
+    "Unknown16": 1.0,
+    "Unknown17": 1.0,
+    "Unknown20": 3.4028235E+38
+  },
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\ShipRoot.agx",
+      "BNAM": "ships\\discovery\\characterassets\\skeleton.rig",
+      "CNAM": "ships\\discovery\\animations",
+      "DNAM": "spaceshipresponse.txt"
+    },
+    {
+      "MutagenObjectType": "AttachParentArrayComponent",
+      "Slots": [
+        "00101A:Starfield.esm",
+        "24A05E:Starfield.esm",
+        "001012:Starfield.esm",
+        "249FEA:Starfield.esm",
+        "001016:Starfield.esm",
+        "003475:Starfield.esm",
+        "008226:Starfield.esm"
+      ]
+    },
+    {
+      "MutagenObjectType": "ExternalDataSourceComponent",
+      "ExternalBaseTemplate": "Null",
+      "EXASs": [],
+      "EXBS": ""
+    },
+    {
+      "MutagenObjectType": "ForcedLocRefTypeComponent",
+      "ForcedLocations": [
+        "002419:arc_lodgestn.esp"
+      ]
+    },
+    {
+      "MutagenObjectType": "LinkedVoiceTypeComponent",
+      "VoiceType": "Null"
+    },
+    {
+      "MutagenObjectType": "PapyrusScriptsComponent"
+    },
+    {
+      "MutagenObjectType": "PathingDataComponent"
+    },
+    {
+      "MutagenObjectType": "PropertySheetComponent",
+      "Properties": [
+        {
+          "ActorValue": "0002DC:Starfield.esm",
+          "Value": 50000.0
+        },
+        {
+          "ActorValue": "000390:Starfield.esm",
+          "Value": 1.0
+        },
+        {
+          "ActorValue": "040CE0:Starfield.esm"
+        },
+        {
+          "ActorValue": "04B3BF:Starfield.esm",
+          "Value": 1.0
+        },
+        {
+          "ActorValue": "0002DA:Starfield.esm",
+          "Value": 100.0
+        },
+        {
+          "ActorValue": "018DFA:Starfield.esm",
+          "Value": 30.0
+        },
+        {
+          "ActorValue": "00854F:Starfield.esm",
+          "Value": 350.0
+        },
+        {
+          "ActorValue": "2CC9EA:Starfield.esm",
+          "Value": 10.0
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "SpaceshipAIActorComponent",
+      "SpaceshipAIActor": "001A06:arc_lodgestn.esp"
+    },
+    {
+      "MutagenObjectType": "SpaceshipEquipmentComponent",
+      "ESSF": "0x00000000"
+    },
+    {
+      "MutagenObjectType": "SpaceshipWeaponBindingsComponent",
+      "Slot1": -1,
+      "Slot2": -1,
+      "Slot3": -1
+    },
+    {
+      "MutagenObjectType": "FormLinkDataComponent",
+      "Links": [
+        {
+          "Keyword": "00662F:Starfield.esm",
+          "LinkedForm": "000806:arc_lodgestn.esp"
+        },
+        {
+          "Keyword": "0055E9:Starfield.esm",
+          "LinkedForm": "000904:arc_lodgestn.esp"
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "BlueprintComponent",
+      "Items": [
+        {
+          "BaseItem": "05AECB:Starfield.esm",
+          "Position": "0.06694317, -7.251672, 6.896211",
+          "Rotation": "-0, -0, 2.3825878E-07"
+        },
+        {
+          "BaseItem": "05AECF:Starfield.esm",
+          "Position": "0.06694412, 4.7483273, -3.6037874",
+          "PartID": 1
+        },
+        {
+          "BaseItem": "00B73D:Starfield.esm",
+          "Position": "-7.933056, -7.25167, 3.3962116",
+          "Rotation": "-0, -0, -3.1415925",
+          "PartID": 2
+        },
+        {
+          "BaseItem": "05AECE:Starfield.esm",
+          "Position": "0.06694412, 4.748328, -0.1037879",
+          "PartID": 3
+        },
+        {
+          "BaseItem": "0179E3:Starfield.esm",
+          "Position": "-3.083057, 1.0883279, 5.366212",
+          "Rotation": "5.4787546E-07, 1.0471969, 6.8300244E-07",
+          "PartID": 5
+        },
+        {
+          "BaseItem": "05AECD:Starfield.esm",
+          "Position": "0.06694317, -7.251672, 3.3962116",
+          "Rotation": "-0, -0, 2.383227E-07",
+          "PartID": 6
+        },
+        {
+          "BaseItem": "05AECA:Starfield.esm",
+          "Position": "0.06694412, 16.74833, -0.1037879",
+          "PartID": 7
+        },
+        {
+          "BaseItem": "05AECC:Starfield.esm",
+          "Position": "8.066942, -7.251672, -0.1037879",
+          "Rotation": "-0, -0, -3.1415925",
+          "PartID": 8
+        },
+        {
+          "BaseItem": "05AED3:Starfield.esm",
+          "Position": "0.06694317, 0.74832726, 3.3962116",
+          "Rotation": "-0, -0, 2.3838663E-07",
+          "PartID": 9
+        },
+        {
+          "BaseItem": "05AED2:Starfield.esm",
+          "Position": "0.06694317, -7.251672, -0.1037879",
+          "Rotation": "-0, -0, 2.3838663E-07",
+          "PartID": 10
+        },
+        {
+          "BaseItem": "05AED1:Starfield.esm",
+          "Position": "8.066944, 8.748327, -3.603788",
+          "Rotation": "-0, -0, 1.7878996E-07",
+          "PartID": 11
+        },
+        {
+          "BaseItem": "05AED0:Starfield.esm",
+          "Position": "-7.933055, 8.748327, -3.603788",
+          "Rotation": "-0, -0, -2.3838666E-07",
+          "PartID": 12
+        },
+        {
+          "BaseItem": "05AED4:Starfield.esm",
+          "Position": "0.06694317, -7.2516756, -3.6037874",
+          "Rotation": "-0, -0, 2.3825883E-07",
+          "PartID": 13
+        },
+        {
+          "BaseItem": "05AEC9:Starfield.esm",
+          "Position": "0.06694412, 8.748328, 3.3962116",
+          "PartID": 14
+        },
+        {
+          "BaseItem": "05AECC:Starfield.esm",
+          "Position": "-7.933058, -7.2516756, -0.1037879",
+          "Rotation": "-0, -0, -6.3911876E-11",
+          "PartID": 15
+        },
+        {
+          "BaseItem": "055CD2:Starfield.esm",
+          "Position": "3.2169433, 1.0883265, 5.366212",
+          "Rotation": "-3.8079793E-07, -1.0471966, 4.489261E-07",
+          "PartID": 16
+        },
+        {
+          "BaseItem": "26BAC9:Starfield.esm",
+          "Position": "0.06694126, -15.251672, 3.3962116",
+          "Rotation": "-0, -0, 2.3825883E-07",
+          "PartID": 17
+        }
+      ],
+      "BODSRows": [
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {},
+        {}
+      ],
+      "BLUF": 4,
+      "NextPartID": 18
+    },
+    {
+      "MutagenObjectType": "DestructibleObjectComponent",
+      "Destructible": {
+        "Data": {
+          "Health": 1,
+          "DESTCount": 1
+        },
+        "Stages": [
+          {
+            "Flags": [
+              "Disable",
+              "Destroy"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "2B4324:Starfield.esm",
+        "3402A3:Starfield.esm",
+        "080237:Starfield.esm",
+        "02B71F:Starfield.esm",
+        "249FB3:Starfield.esm",
+        "214675:Starfield.esm"
+      ]
+    },
+    {
+      "MutagenObjectType": "ContainerComponent"
+    },
+    {
+      "MutagenObjectType": "FullNameComponent",
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Horizon Station"
+      }
+    },
+    {
+      "MutagenObjectType": "ModelComponent",
+      "Model": {
+        "File": "Markers\\EditorMarkers\\ShipMarker01.nif",
+        "FLLD": "0x01000000"
+      }
+    },
+    {
+      "MutagenObjectType": "MagicTargetFormComponent"
+    }
+  ],
+  "Template": "00346E:Starfield.esm",
+  "STRVs": [
+    "BGSMod_Template_Component",
+    "Spaceship_InstanceData"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "01D618:Starfield.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "00ACEA:Starfield.esm",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ]
+}

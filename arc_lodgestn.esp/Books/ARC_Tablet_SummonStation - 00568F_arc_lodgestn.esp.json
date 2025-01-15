@@ -1,0 +1,66 @@
+{
+  "FormKey": "00568F:arc_lodgestn.esp",
+  "EditorID": "ARC_Tablet_SummonStation",
+  "FormVersion": 576,
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "ARC_Vault:ARC_SQ_HZN_Remote",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ARC_SQ_HZN_Follower",
+            "Object": "00183D:arc_lodgestn.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-0.08850098, -0.06524568, -0.00024414062",
+    "Second": "0.0881958, 0.06524748, 0.021087646"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Preview": "0162A7:Starfield.esm",
+    "Inventory": "03D203:Starfield.esm"
+  },
+  "XALG": "0x0800000000000000",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Station Remote"
+  },
+  "Model": {
+    "File": "Items\\DataSlate\\dataslate01_fp.nif",
+    "MaterialSwaps": [
+      "1CE3D2:Starfield.esm"
+    ],
+    "FLLD": "0x01000000",
+    "XFLG": "0x02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "[ CONNECTING .... ]\r\n[ CONNECTION ESTABLISHED ]\r\n\r\n[ HORIZON STATION SPOOLING UP FOR JUMP TO YOUR LOCATION ]"
+  },
+  "Keywords": [
+    "1FC86C:Starfield.esm",
+    "11A47A:Starfield.esm",
+    "1CC46A:Starfield.esm",
+    "022CE4:Starfield.esm"
+  ],
+  "Value": 86,
+  "Weight": 0.8,
+  "Flags": [
+    "0x20"
+  ],
+  "Teaches": {
+    "MutagenObjectType": "BookTeachesNothing",
+    "RawContent": 0
+  },
+  "DNAMUnknown": 1,
+  "CNAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "InventoryArt": "0C64CD:Starfield.esm"
+}

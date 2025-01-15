@@ -1,0 +1,18 @@
+{
+  "FormKey": "00102B:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Gizmo_PortalDevice",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.03014632, -0.09544195, -0.15732776",
+    "Second": "0.35811123, 0.1870818, 0.48350525"
+  },
+  "ODTY": 0.0,
+  "Cell": "000CA3:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Portal Device"
+  }
+}

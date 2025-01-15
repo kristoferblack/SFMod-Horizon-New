@@ -1,0 +1,21 @@
+{
+  "FormKey": "0020D6:arc_lodgestn.esp",
+  "EditorID": "ARC_Eye_ParentLocation_Leviathan",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Horizon Station Orbital Location"
+  },
+  "Keywords": [
+    "2253D1:Starfield.esm",
+    "080237:Starfield.esm",
+    "2B4324:Starfield.esm"
+  ],
+  "Faction": {
+    "UnknownDATA2": 1
+  },
+  "ParentLocation": "01B244:Starfield.esm",
+  "WorldLocationRadius": 0.0,
+  "ActorFadeMult": 1.0,
+  "TNAM": 0.0
+}

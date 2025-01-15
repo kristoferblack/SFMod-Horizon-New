@@ -1,0 +1,39 @@
+{
+  "FormKey": "001A66:arc_lodgestn.esp",
+  "EditorID": "ARC_Term_DataCore",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Data Core Terminal"
+  },
+  "ShowBodyText": "Document",
+  "MenuButtonStyle": [
+    "CanBeDesktop"
+  ],
+  "Style": "Kiosk",
+  "INAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "BodyTexts": [],
+  "MenuItems": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Disable Fuel Mechanics"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 1,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText"
+      }
+    }
+  ]
+}

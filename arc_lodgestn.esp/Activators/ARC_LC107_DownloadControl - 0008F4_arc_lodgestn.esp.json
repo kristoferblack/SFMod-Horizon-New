@@ -1,0 +1,29 @@
+{
+  "FormKey": "0008F4:arc_lodgestn.esp",
+  "EditorID": "ARC_LC107_DownloadControl",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.1628418, -0.04909441, -0.16906738",
+    "Second": "0.1628418, 0, 0.16870117"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "setdressing\\galbank_vaultcontrol\\vaultlever01\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\galbank_vaultcontrol\\vaultlever01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Download Control Switch"
+  },
+  "Model": {
+    "File": "SetDressing\\GalBank_VaultControl\\vaultlever01\\VaultLever01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "ActivationAngle": 360
+}

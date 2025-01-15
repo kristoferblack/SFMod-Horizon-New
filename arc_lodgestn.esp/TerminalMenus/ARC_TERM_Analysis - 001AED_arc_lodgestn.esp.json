@@ -1,0 +1,161 @@
+{
+  "FormKey": "001AED:arc_lodgestn.esp",
+  "EditorID": "ARC_TERM_Analysis",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Analysis Terminal"
+  },
+  "ShowBodyText": "Folder",
+  "MenuButtonStyle": [
+    "CanBeDesktop"
+  ],
+  "Style": "Windows",
+  "INAM": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "BodyTexts": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "ANALYSIS STATION"
+      },
+      "UseTemplatedText": false
+    }
+  ],
+  "MenuItems": [
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 001: Initial Findings"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 1,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "Preliminary analysis suggests the station's architecture is both advanced and... Â¦Â¦Â¦Â¦Â¦[REDACTED]. Materials [REDACTED], some components resonate at frequencies we've never encountered.\r\n\r\nDate: Cycle 003"
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 009: Anomaly Detection"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 2,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "We've detected anomalies in core readingspulses that fluctuate but don't align with any known energy signatures. Nothing harmful... yet.\r\n\r\nDate: Cycle 011"
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 017: Strange Coordinates"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 3,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "Core systems accessed by accident. Found coordinates logged that don't correspond to known space charts. Coordinates suggest... deep space, far beyond usual limits.\r\n\r\nDate: Cycle 027"
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 024: Disappearance"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 5,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "One of our engineers, Connelly, is missing. Security footage shows him walking toward the core... and then static. Sensors say he's not on board anymore.\r\n\r\nDate: Cycle 038"
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 032: New Signals"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 4,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "Strange signals broadcasting intermittently from unknown origin. It's repetitive, almost like a warning beacon. Or... a call for help?\r\n\r\nDate: Cycle 046"
+        }
+      }
+    },
+    {
+      "Text": {
+        "TargetLanguage": "English",
+        "Value": "Log 046: Level B Incident"
+      },
+      "ShortText": {
+        "TargetLanguage": "English",
+        "Value": ""
+      },
+      "Flags": [
+        "CreatesNewWindow"
+      ],
+      "UnusedISET2": "0x000000",
+      "ID": 6,
+      "Target": {
+        "MutagenObjectType": "TerminalMenuItemDisplayText",
+        "DisplayText": {
+          "TargetLanguage": "English",
+          "Value": "Crew reported seeing [REDACTED] followed by [REDACTED] on Level B. \r\n\r\nWe've sealed the deck as a precaution.\r\n\r\n\r\nDate: Cycle 059"
+        }
+      }
+    }
+  ]
+}

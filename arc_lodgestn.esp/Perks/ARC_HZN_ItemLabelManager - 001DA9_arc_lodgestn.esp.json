@@ -1,0 +1,208 @@
+{
+  "FormKey": "001DA9:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_ItemLabelManager",
+  "FormVersion": 576,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Changes item labels around Horizon Station"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Changes generic item activator labels for more descriptive ones to assist with player use and wayfinding."
+  },
+  "Flags": [
+    "PcPlayable"
+  ],
+  "Ranks": [
+    {
+      "Effects": [
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16618,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "001DAB:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                },
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16618,
+                  "Data": {
+                    "MutagenObjectType": "GetIsIDConditionData",
+                    "FirstParameter": "004068:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 0,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Light Switch"
+          }
+        },
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "001DAE:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                },
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "GetIsIDConditionData",
+                    "FirstParameter": "004068:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 1,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Toggle Dome Sunshield"
+          }
+        },
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "GetIsObjectTypeConditionData"
+                  },
+                  "ComparisonValue": 1.0
+                },
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "001DAF:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 2,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Use Enhance Pod"
+          }
+        },
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "001DF9:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 3,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Toggle Gravity"
+          }
+        },
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "0012B1:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 4,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Toggle Fireplace"
+          }
+        },
+        {
+          "MutagenObjectType": "PerkEntryPointSetText",
+          "Conditions": [
+            {
+              "RunOnTabIndex": 1,
+              "Conditions": [
+                {
+                  "MutagenObjectType": "ConditionFloat",
+                  "Unknown2": 16658,
+                  "Data": {
+                    "MutagenObjectType": "HasKeywordConditionData",
+                    "FirstParameter": "00211E:arc_lodgestn.esp"
+                  },
+                  "ComparisonValue": 1.0
+                }
+              ]
+            }
+          ],
+          "EntryPoint": "SetActivateLabel",
+          "PerkConditionTabCount": 2,
+          "PerkEntryID": 5,
+          "Text": {
+            "TargetLanguage": "English",
+            "Value": "Toggle Shutters"
+          }
+        }
+      ],
+      "Description": {
+        "TargetLanguage": "English",
+        "Value": ""
+      }
+    }
+  ]
+}

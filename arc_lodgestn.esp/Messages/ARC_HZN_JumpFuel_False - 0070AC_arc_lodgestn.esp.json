@@ -1,0 +1,19 @@
+{
+  "FormKey": "0070AC:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_JumpFuel_False",
+  "FormVersion": 576,
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "ERROR! Need 100 fuel in station helium tanks to jump."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Not enough fuel"
+  },
+  "DisplayTime": 10,
+  "BNAM": 4294967295,
+  "ShortTitle": {
+    "TargetLanguage": "English",
+    "Value": "Not enough fuel"
+  }
+}

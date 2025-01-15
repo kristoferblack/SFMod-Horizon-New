@@ -1,0 +1,21 @@
+{
+  "FormKey": "001459:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 512,
+  "EditorID": "ARC_HZN_KeyholePlug_Orbitals_AltSide",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200"
+  ],
+  "ObjectBounds": {
+    "First": "-1.9688985, -1.333814, 0.10373643",
+    "Second": "1.2713354, 2.0715373, 2.6260061"
+  },
+  "ODTY": 0.0,
+  "Cell": "00145C:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab"
+  ]
+}

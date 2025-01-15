@@ -1,0 +1,23 @@
+{
+  "FormKey": "003B94:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_ShelfBooks_06",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.03246046, -0.16980775, -2.4017134",
+    "Second": "0.96834934, 0.11093243, 0.66857946"
+  },
+  "ODTY": 0.0,
+  "Cell": "003B21:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

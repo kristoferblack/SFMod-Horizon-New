@@ -1,0 +1,108 @@
+{
+  "FormKey": "002C2F:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "ARC_Outpost_Mannequin_Male03",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-0.31000048, -0.31000048, -4.7683716E-07",
+    "Second": "0.31000048, 0.31000048, 1.8000004"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Outpost": "238A38:Starfield.esm",
+    "Preview": "178A45:Starfield.esm"
+  },
+  "Flags": [
+    "Essential",
+    "AutoCalcStats",
+    "DoesntAffectStealthMeter",
+    "DoesNotBleed",
+    "SimpleActor",
+    "IsGhost",
+    "0x40000000",
+    "Invulnerable"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "21182",
+  "DefaultTemplate": "1EE4D6:Starfield.esm",
+  "TemplateActors": {
+    "StatsTemplate": "1EE4D6:Starfield.esm",
+    "FactionsTemplate": "1EE4D6:Starfield.esm",
+    "SpellListTemplate": "1EE4D6:Starfield.esm",
+    "AiDataTemplate": "1EE4D6:Starfield.esm",
+    "AiPackagesTemplate": "1EE4D6:Starfield.esm",
+    "BaseDataTemplate": "1EE4D6:Starfield.esm",
+    "ScriptTemplate": "1EE4D6:Starfield.esm",
+    "KeywordsTemplate": "1EE4D6:Starfield.esm",
+    "Unknown2": "1EE4D6:Starfield.esm"
+  },
+  "Race": "00347D:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C3:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C4:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C6:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C7:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C8:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002D4:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002D5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002DA:Starfield.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DC:Starfield.esm",
+      "Value": -85.0
+    }
+  ],
+  "Confidence": "Average",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "10DB05:Starfield.esm"
+  ],
+  "Class": "002F64:Starfield.esm",
+  "CalculatedHealth": 20,
+  "GearedUpWeapons": 1,
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {},
+  "Tints": [],
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Open"
+  },
+  "SkinToneIndex": 0,
+  "Pronoun": "Unspecified",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

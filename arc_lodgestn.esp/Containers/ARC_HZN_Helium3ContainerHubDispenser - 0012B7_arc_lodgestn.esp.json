@@ -1,0 +1,42 @@
+{
+  "FormKey": "0012B7:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Helium3ContainerHubDispenser",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.67844945, -2.2979972, 0.3215332",
+    "Second": "0.6784498, -1.6334581, 1.6054688"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridOpenClose01.agx",
+      "BNAM": "setdressing\\animated\\helium3container01\\helium3containerhubplug01\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\animated\\helium3container01\\helium3containerhubplug01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Helium 3 Dispenser"
+  },
+  "Model": {
+    "File": "SetDressing\\Animated\\Helium3Container01\\Helium3ContainerHubPlug01\\Helium3ContainerHubPlug01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "00558E:Starfield.esm",
+        "Count": 10
+      }
+    }
+  ],
+  "NativeTerminal": "38D14B:Starfield.esm",
+  "OpenSound": {
+    "Start": "ce414c2a-dbcc-20d3-34b7-5b63e2016b97"
+  },
+  "CloseSound": {
+    "Start": "da8c485e-8de2-6990-f82d-96fc89d13a8d"
+  },
+  "DisplayFilter": "265B98:Starfield.esm"
+}

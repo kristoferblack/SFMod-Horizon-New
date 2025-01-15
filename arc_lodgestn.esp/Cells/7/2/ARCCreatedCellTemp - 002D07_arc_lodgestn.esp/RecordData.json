@@ -1,0 +1,117 @@
+{
+  "FormKey": "002D07:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "ARCCreatedCellTemp",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "IsInteriorCell",
+    "CantTravelFromHere",
+    "0x80000"
+  ],
+  "Lighting": {
+    "AmbientColor": "#00000000",
+    "DirectionalColor": "#00000000",
+    "FogNearColor": "#00000000",
+    "DirectionalFade": 1.0,
+    "FogPower": 1.0,
+    "FogFarColor": "#00000000",
+    "FogMax": 1.0,
+    "Unknown1": 1951,
+    "NearHeightRange": 10000.0,
+    "ForColorHighNear": "#00000000",
+    "ForColorHighFar": "#00000000",
+    "HighDensityScale": 1.0,
+    "FogNearScale": 1.0,
+    "FogFarScale": 1.0,
+    "FogHighNearScale": 1.0,
+    "FogHighFarScale": 1.0,
+    "FarHeightRange": 10000.0,
+    "Unknown2": 2
+  },
+  "LightingTemplate": "Null",
+  "WaterHeight": 3.4028235E+38,
+  "XILS": 1.0,
+  "UnknownGroupData": 1,
+  "PersistentUnknownGroupData": 1,
+  "Persistent": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "002D20:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "00003B:Starfield.esm",
+      "Position": "-575.0132, 923.6996, -3.030125E-05"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "002D02:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "000010:Starfield.esm",
+      "Radius": 50.0,
+      "MapMarker": {
+        "Flags": [
+          "Visible",
+          "CanTravelTo",
+          "0x10",
+          "0x20",
+          "0x200"
+        ],
+        "Name": {
+          "TargetLanguage": "English",
+          "Value": "Horizon Station"
+        },
+        "Type": 33,
+        "VNAM": 7,
+        "UNAM": {
+          "TargetLanguage": "English",
+          "Value": "Horizon Orbital Station"
+        },
+        "VISI": 0
+      },
+      "LinkedReferences": [
+        {
+          "Reference": "002D20:arc_lodgestn.esp"
+        }
+      ],
+      "Position": "-648.96594, 921.89954, -6.0818827E-05"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "004B91:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "00A17A:Starfield.esm",
+      "Position": "208.20665, -149.8534, 297.3756",
+      "Rotation": "0.18724899, 0.18405011, 5.5151176"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "004B92:arc_lodgestn.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "FormVersion": 576,
+      "StarfieldMajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "000034:Starfield.esm",
+      "Position": "232.34958, -282.3612, -3.0517578E-05",
+      "Rotation": "0, 0, 5.4977875"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

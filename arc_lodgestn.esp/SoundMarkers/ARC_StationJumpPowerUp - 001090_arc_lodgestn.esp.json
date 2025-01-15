@@ -1,0 +1,10 @@
+{
+  "FormKey": "001090:arc_lodgestn.esp",
+  "EditorID": "ARC_StationJumpPowerUp",
+  "FormVersion": 576,
+  "ODTY": 0.0,
+  "SMLS": {
+    "Start": "6a834181-2492-54ca-e35e-ebc0f7a949a1",
+    "Stop": "cd8e4e4b-2f26-4ebf-049f-cf7781d13fb5"
+  }
+}

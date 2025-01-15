@@ -1,0 +1,79 @@
+{
+  "FormKey": "001A06:arc_lodgestn.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 4456448,
+  "EditorID": "ARC_TheLodgeStnShip_AutopilotAI",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "Compressed",
+    "0x400000"
+  ],
+  "ODTY": 0.0,
+  "Flags": [
+    "Respawn",
+    "Invulnerable"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 60
+  },
+  "DispositionBase": 35,
+  "Race": "025739:Starfield.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C3:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C4:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C6:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C7:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002C8:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002D4:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002D5:Starfield.esm"
+    },
+    {
+      "ActorValue": "0002DA:Starfield.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "00039D:Starfield.esm"
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Class": "010B2F:Starfield.esm",
+  "GearedUpWeapons": 1,
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "DefaultPackageList": "0110AA:Starfield.esm",
+  "Tints": [],
+  "SkinToneIndex": 0,
+  "Pronoun": "Unspecified",
+  "MajorFlags": [
+    "0x40000",
+    "0x400000"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "FormKey": "004AC0:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Fan_CCW",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Makes fan spin counter clockwise in hydro lab for best visual effect.",
+  "Type": "None",
+  "FNAM": "0x00000000"
+}

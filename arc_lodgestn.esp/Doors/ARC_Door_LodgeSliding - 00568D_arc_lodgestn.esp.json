@@ -1,0 +1,37 @@
+{
+  "FormKey": "00568D:arc_lodgestn.esp",
+  "EditorID": "ARC_Door_LodgeSliding",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.99999785, 1.8013756, 0.010070333",
+    "Second": "1.0000021, 1.8674313, 2.3107808"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "architecture\\generic\\elevators\\genericelevator\\animated\\doors\\elvgen_exsm_doorouter01\\characterassets\\skeleton.rig",
+      "CNAM": "architecture\\generic\\elevators\\genericelevator\\animated\\doors\\elvgen_exsm_doorouter01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door"
+  },
+  "Model": {
+    "File": "elvgen_exsm_doorouter01_na_lodgedoor03.nif",
+    "FLLD": "0x01000000"
+  },
+  "OpenSound": {
+    "Start": "56964a86-832a-b3ad-727a-0bd25545b48e"
+  },
+  "CloseSound": {
+    "Start": "a4004f56-4dfe-37d4-f0b8-98e75ac83494"
+  },
+  "Flags": [
+    "Sliding"
+  ],
+  "DEVT": "0x01000000",
+  "ANAM": "0x02000000"
+}

@@ -1,0 +1,48 @@
+{
+  "FormKey": "0013FC:arc_lodgestn.esp",
+  "EditorID": "ARC_Outpost_Display_Weapon_Wall_Trapezoid01",
+  "FormVersion": 576,
+  "ObjectBounds": {
+    "First": "-0.54589844, 0.001373291, -0.25",
+    "Second": "0.54589844, 0.058013916, 0.25"
+  },
+  "ODTY": 0.0,
+  "Transforms": {
+    "Outpost": "1A7754:Starfield.esm",
+    "Preview": "178A46:Starfield.esm"
+  },
+  "SnapTemplate": "001097:arc_lodgestn.esp",
+  "Components": [
+    {
+      "MutagenObjectType": "DisplayCaseComponent",
+      "Items": [
+        {
+          "DisplayFilter": "001608:arc_lodgestn.esp",
+          "Unknown2": 1
+        }
+      ],
+      "DCED": [
+        0
+      ]
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Weapon Rack"
+  },
+  "Model": {
+    "File": "setdressing/neon\\fancydisplaycasehalf01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "2192D5:Starfield.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0313EB:Starfield.esm",
+      "Value": 1.0
+    }
+  ],
+  "DisplayFilter": "001608:arc_lodgestn.esp"
+}

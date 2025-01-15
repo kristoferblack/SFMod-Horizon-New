@@ -1,0 +1,36 @@
+{
+  "FormKey": "136C4B:Starfield.esm",
+  "EditorID": "ElvGen_ExSm_DoorFull01",
+  "FormVersion": 576,
+  "Version2": 6,
+  "ObjectBounds": {
+    "First": "-1.0097635, 1.5997604, -1.0243617E-05",
+    "Second": "1.0097678, 1.8602592, 2.299062"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "architecture\\generic\\elevators\\genericelevator\\animated\\doors\\elvgen_exsm_doorinner01\\characterassets\\skeleton.rig",
+      "CNAM": "architecture\\generic\\elevators\\genericelevator\\animated\\doors\\elvgen_exsm_doorinner01\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door"
+  },
+  "Model": {
+    "File": "Architecture/Generic/Elevators/GenericElevator/Animated/Doors/ElvGen_ExSm_DoorInner01/ElvGen_ExSm_DoorFull01.nif",
+    "FLLD": "0x01000000"
+  },
+  "NativeTerminal": "227D93:Starfield.esm",
+  "OpenSound": {
+    "Start": "56964a86-832a-b3ad-727a-0bd25545b48e"
+  },
+  "CloseSound": {
+    "Start": "a4004f56-4dfe-37d4-f0b8-98e75ac83494"
+  },
+  "DEVT": "0x01000000",
+  "ANAM": "0x02000000"
+}

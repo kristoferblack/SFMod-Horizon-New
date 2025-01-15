@@ -1,0 +1,77 @@
+{
+  "FormKey": "0087FA:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 536870912,
+  "EditorID": "ARC_HZN_Term_Mainframe_WallMount",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x20000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "TerminalScript"
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-0.34999055, -0.2007668, 1.0498534",
+    "Second": "0.2999118, 0.07141118, 1.4971191"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\HybridStateGraph01.agx",
+      "BNAM": "setdressing\\terminals\\terminalactivatora01\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\terminals\\terminalactivatora01\\animations"
+    },
+    {
+      "MutagenObjectType": "EffectSequenceComponent",
+      "REFL": "0x4245544808000000040000000900000053545254A400000042475345666665637453657175656E6365466F726D436F6D706F6E656E740075704D61700045666665637453657175656E63654D61700053657175656E6365730070506172656E74466F726D0045666665637453657175656E63654D61704D657461646174610054696D656C696E65537461727454696D650054696D656C696E65556E697473506572506978656C004D61704D65746164617461004D6574616461746100545950450400000003000000434C41533C0000002500000000000000000004003700000004FFFFFF080030004100000005FFFFFF480008008F0000004D000000500008009B00000004FFFFFF58005800434C4153180000000000000000000000000001001F00000005FFFFFF48000800434C4153240000004D00000000000000000002006700000011FFFFFF000004007900000011FFFFFF040004004F424A541800000000000000250000000DFFFFFF8EB32100000000000000803F4D4150430C00000001FFFFFF01FFFFFF000000004D4150430C00000001FFFFFF01FFFFFF00000000"
+    }
+  ],
+  "Menu": "00847B:arc_lodgestn.esp",
+  "Background": "Default",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mainframe Interface"
+  },
+  "Model": {
+    "File": "SetDressing\\Terminals\\TerminalActivatorA01\\TerminalActivatorA01.nif",
+    "FLLD": "0x01000000"
+  },
+  "Keywords": [
+    "25E8DE:Starfield.esm",
+    "1CC206:Starfield.esm",
+    "12FD88:Starfield.esm",
+    "12F848:Starfield.esm",
+    "0B799F:Starfield.esm"
+  ],
+  "PNAM": "0xCC4C3300",
+  "FNAM": "0x0000",
+  "JNAM": "0x6801",
+  "MarkerFlags": "1073741825",
+  "GNAM": "0x6801",
+  "WorkbenchData": "0x00",
+  "FurnitureTemplate": "0FFAD2:Starfield.esm",
+  "MarkerModel": "markers/furnituremarkers\\furn_human_standingterminal.nif",
+  "MarkerParameters": [
+    {
+      "Offset": "0, -0.19999999, 0",
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFFFFFFFFFF"
+    }
+  ],
+  "MajorFlags": [
+    "0x20000000"
+  ]
+}

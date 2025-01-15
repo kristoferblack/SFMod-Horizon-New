@@ -1,0 +1,19 @@
+{
+  "FormKey": "00715C:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_FuelMechanic_Disable",
+  "FormVersion": 576,
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Station Fuel System: Disabled"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fuel mechanic disabled"
+  },
+  "DisplayTime": 10,
+  "BNAM": 4294967295,
+  "ShortTitle": {
+    "TargetLanguage": "English",
+    "Value": "Fuel mechanic disabled"
+  }
+}

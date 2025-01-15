@@ -1,0 +1,9 @@
+{
+  "FormKey": "002230:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Tag_DoorLock",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Adds an option to lock / unlock doors when player is interacting with door.",
+  "Type": "None",
+  "FNAM": "0x00000000"
+}

@@ -1,0 +1,9 @@
+{
+  "FormKey": "00211E:arc_lodgestn.esp",
+  "EditorID": "ARC_HZN_Tag_WindowShutter",
+  "FormVersion": 576,
+  "Color": "#00FFFFFF",
+  "Notes": "Display activate message appropriate for window shutters ref'd to this activator.",
+  "Type": "None",
+  "FNAM": "0x00000000"
+}

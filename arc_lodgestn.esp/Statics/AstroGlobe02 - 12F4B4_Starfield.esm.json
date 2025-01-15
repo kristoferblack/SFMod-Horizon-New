@@ -1,0 +1,25 @@
+{
+  "FormKey": "12F4B4:Starfield.esm",
+  "EditorID": "AstroGlobe02",
+  "FormVersion": 576,
+  "Version2": 2,
+  "ObjectBounds": {
+    "First": "-0.35498047, -0.35498047, -0.35546875",
+    "Second": "0.35498047, 0.35498047, 0.35546875"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "SetDressing\\Neon\\AstroGlobe02.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

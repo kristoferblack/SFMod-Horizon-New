@@ -1,0 +1,27 @@
+{
+  "FormKey": "002C02:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 268435456,
+  "EditorID": "ARC_DisplayCase_Tilted_A_EndcapL01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x10000000"
+  ],
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent",
+      "Keywords": [
+        "067CBD:Starfield.esm"
+      ]
+    }
+  ],
+  "Model": {
+    "File": "SetDressing\\Displays\\Tilted\\DisplayCase_Tilted_A_EndcapL01.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}

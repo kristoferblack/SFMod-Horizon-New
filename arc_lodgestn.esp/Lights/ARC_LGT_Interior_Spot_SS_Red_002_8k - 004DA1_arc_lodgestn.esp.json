@@ -1,0 +1,77 @@
+{
+  "FormKey": "004DA1:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 32768,
+  "EditorID": "ARC_LGT_Interior_Spot_SS_Red_002_8k",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "VisibleWhenDistant"
+  ],
+  "ObjectBounds": {
+    "First": "-0.19995116, -0.1027832, -0.1027832",
+    "Second": "0.11041258, 0.1027832, 0.10278321"
+  },
+  "Components": [
+    {
+      "MutagenObjectType": "ContactShadowComponent",
+      "Items": [
+        {
+          "Unknown1": 0.009,
+          "Unknown2": 3.0,
+          "Unknown3": 10.0,
+          "Unknown4": 0.2,
+          "Unknown5": 0.06
+        }
+      ]
+    },
+    {
+      "MutagenObjectType": "ObjectWindowFilterComponent",
+      "INTV": "0x01000000",
+      "FLTR": "Lights/Interior/Spot/Shadow/Standard/"
+    }
+  ],
+  "Model": {
+    "FLLD": "0x01000000"
+  },
+  "Time": -1,
+  "Radius": 5.0,
+  "Color": "#00D5551E",
+  "Flags": [
+    "0x1"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 0.1,
+  "PbrLightTemperatureK": 5200,
+  "PbrLuminousPowerLm": 18000,
+  "Type": "ShadowSpotlight",
+  "UseAdaptiveLighting": true,
+  "AdaptiveLightEv100Min": 3.0,
+  "AdaptiveLightEv100Max": 14.0,
+  "RadiusFalloutExponent": 4.0,
+  "Barndoors": {
+    "Right": 1.0,
+    "Top": 1.0,
+    "FalloffIntensity": 100.0,
+    "HasFalloff": true,
+    "Unused": 47802
+  },
+  "Roundness": {
+    "Falloff": 1.0
+  },
+  "GoboData": {
+    "RotationPivotU": 0.5,
+    "RotationPivotV": 0.5,
+    "StaticScaleU": 1.0,
+    "StaticScaleV": 1.0
+  },
+  "Layer": "15",
+  "AreaLight": {
+    "Width": 1.0,
+    "Height": 1.0,
+    "Radius": 1.0
+  },
+  "VolumetricLightIntensityScale": 0.9,
+  "MajorFlags": [
+    "0x8000"
+  ]
+}
