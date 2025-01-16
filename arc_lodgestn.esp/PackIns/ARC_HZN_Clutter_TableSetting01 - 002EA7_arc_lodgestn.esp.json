@@ -1,0 +1,23 @@
+{
+  "FormKey": "002EA7:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 2560,
+  "EditorID": "ARC_HZN_Clutter_TableSetting01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "0x200",
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-0.362799, -0.044962406, 0",
+    "Second": "0.28460303, 0.61288464, 0.17858887"
+  },
+  "ODTY": 0.0,
+  "Cell": "002E97:arc_lodgestn.esp",
+  "Version": 0,
+  "FNAM": "0x0C000000",
+  "MaterialSwaps": [],
+  "MajorFlags": [
+    "Prefab",
+    "0x800"
+  ]
+}

@@ -1,7 +1,6 @@
 {
   "FormKey": "000BA8:arc_lodgestn.esp",
   "FormVersion": 576,
-  "Reference": "000C1B:arc_lodgestn.esp",
   "PackIn": "1B0C41:Starfield.esm",
   "LNAM": "1B0C40:Starfield.esm",
   "MNAM": [

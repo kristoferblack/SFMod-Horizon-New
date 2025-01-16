@@ -563,7 +563,7 @@
       "Lighting": {
         "Fov90PlusMinus": -87.453445,
         "Fade1PlusMinus": 1.6,
-        "Unknown1": 65536
+        "Unknown1": 589828
       },
       "LightArea": {},
       "ReferenceGroup": "004B37:arc_lodgestn.esp",
@@ -738,7 +738,7 @@
       "Lighting": {
         "Fov90PlusMinus": -87.453445,
         "Fade1PlusMinus": 1.6,
-        "Unknown1": 589832
+        "Unknown1": 458762
       },
       "LightArea": {},
       "ReferenceGroup": "004B38:arc_lodgestn.esp",
@@ -964,7 +964,7 @@
       "Lighting": {
         "Fov90PlusMinus": -87.453445,
         "Fade1PlusMinus": 1.6,
-        "Unknown1": 589825
+        "Unknown1": 327683
       },
       "LightArea": {},
       "ReferenceGroup": "004B39:arc_lodgestn.esp",
@@ -1856,7 +1856,7 @@
       "Lighting": {
         "Fov90PlusMinus": -87.453445,
         "Fade1PlusMinus": 1.6,
-        "Unknown1": 393220
+        "Unknown1": 65545
       },
       "LightArea": {},
       "ReferenceGroup": "004B36:arc_lodgestn.esp",
@@ -2002,7 +2002,7 @@
       "Lighting": {
         "Fov90PlusMinus": -87.453445,
         "Fade1PlusMinus": 1.6,
-        "Unknown1": 655369
+        "Unknown1": 327683
       },
       "LightArea": {},
       "ReferenceGroup": "004B3E:arc_lodgestn.esp",

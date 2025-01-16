@@ -1,0 +1,45 @@
+{
+  "FormKey": "0014F1:arc_lodgestn.esp",
+  "MajorRecordFlagsRaw": 32768,
+  "EditorID": "ARC_NA_SecureShelving_Pannel_door01",
+  "FormVersion": 576,
+  "StarfieldMajorRecordFlags": [
+    "VisibleWhenDistant"
+  ],
+  "ObjectBounds": {
+    "First": "0.03213867, -1.0000012, -0.003416748",
+    "Second": "0.07583985, 0.9999994, 3.0000012"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "AnimationGraphComponent",
+      "ANAM": "AnimTextData\\Tables\\Graphs\\SimpleOpenClose01.agx",
+      "BNAM": "setdressing\\newatlantis\\mastinterior\\secure_shelving\\characterassets\\skeleton.rig",
+      "CNAM": "setdressing\\newatlantis\\mastinterior\\secure_shelving\\animations"
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Door"
+  },
+  "Model": {
+    "File": "SetDressing\\NewAtlantis\\MastInterior\\Secure_Shelving\\NA_SecureShelving_Pannel_door01.nif",
+    "FLLD": "0x01000000"
+  },
+  "OpenSound": {
+    "Start": "80a44e43-53a0-ae5f-eaf6-3eb5f56e3283"
+  },
+  "CloseSound": {
+    "Start": "6db94b77-953e-2774-61e1-0a97954c48b9"
+  },
+  "Flags": [
+    "Sliding",
+    "DoNotOpenInCombatSearch"
+  ],
+  "DEVT": "0x01000000",
+  "ANAM": "0x02000000",
+  "MajorFlags": [
+    "HasDistantLOD"
+  ]
+}

@@ -78,11 +78,12 @@
         "Fade1PlusMinus": 0.21017703,
         "EndDistanceCap": 5.2344165,
         "ShadowDepthBias": 0.23749998,
-        "Unknown1": 393224
+        "Unknown1": 393218
       },
       "LightBarndoorData": {
         "HasBarndoor": true,
-        "HasFalloff": true
+        "HasFalloff": true,
+        "Unused": 17079
       },
       "LightArea": {},
       "ReferenceGroup": "006CBB:arc_lodgestn.esp",
@@ -260,7 +261,7 @@
         "Fov90PlusMinus": -18.902855,
         "Fade1PlusMinus": 0.3399862,
         "ShadowDepthBias": 0.07499999,
-        "Unknown1": 3
+        "Unknown1": 327690
       },
       "LightArea": {},
       "LightRoundedness": {
@@ -341,12 +342,11 @@
         "Fade1PlusMinus": 1.6,
         "EndDistanceCap": 5.2344165,
         "ShadowDepthBias": 0.23749998,
-        "Unknown1": 6
+        "Unknown1": 262154
       },
       "LightBarndoorData": {
         "HasBarndoor": true,
-        "HasFalloff": true,
-        "Unused": 4
+        "HasFalloff": true
       },
       "LightArea": {},
       "ReferenceGroup": "000E8E:arc_lodgestn.esp",

@@ -9,11 +9,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "IDCardReaderSuccessMessage",
-            "Object": "110F06:Starfield.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "IDCardReaderNotRespondingMessage",
             "Object": "134511:Starfield.esm"
           },
@@ -31,6 +26,11 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "IDCardReaderFailMissingCardMessage",
             "Object": "170A1F:Starfield.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IDCardReaderSuccessMessage",
+            "Object": "110F06:Starfield.esm"
           }
         ]
       }

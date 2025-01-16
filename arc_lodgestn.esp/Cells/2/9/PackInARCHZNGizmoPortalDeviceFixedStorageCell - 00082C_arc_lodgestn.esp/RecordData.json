@@ -281,13 +281,13 @@
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "TogglerButton",
-                "Object": "0022C2:arc_lodgestn.esp"
+                "Name": "PortalLinkRef",
+                "Object": "001468:arc_lodgestn.esp"
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "PortalLinkRef",
-                "Object": "001468:arc_lodgestn.esp"
+                "Name": "TogglerButton",
+                "Object": "0022C2:arc_lodgestn.esp"
               }
             ]
           }

@@ -4,49 +4,19 @@
   "FormVersion": 576,
   "MasterPersistLocationReferences": [
     {
-      "Actor": "001745:arc_lodgestn.esp",
-      "Location": "000904:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "Actor": "001458:arc_lodgestn.esp",
-      "Location": "000904:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
       "Actor": "002BF4:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
     },
     {
-      "Actor": "004DEA:arc_lodgestn.esp",
-      "Location": "002407:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "Actor": "002BF1:arc_lodgestn.esp",
+      "Actor": "002BF7:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
     },
     {
-      "Actor": "00173B:arc_lodgestn.esp",
-      "Location": "000904:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "Actor": "001A80:arc_lodgestn.esp",
-      "Location": "000904:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "Actor": "001A82:arc_lodgestn.esp",
+      "Actor": "001A81:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
@@ -58,7 +28,7 @@
       "Unknown": -1
     },
     {
-      "Actor": "002BF7:arc_lodgestn.esp",
+      "Actor": "001745:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
@@ -76,13 +46,43 @@
       "Unknown": -1
     },
     {
+      "Actor": "001A80:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
       "Actor": "0013CA:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
     },
     {
-      "Actor": "001A81:arc_lodgestn.esp",
+      "Actor": "001458:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "004DEA:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "00173B:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "002BF1:arc_lodgestn.esp",
+      "Location": "000904:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "Actor": "001A82:arc_lodgestn.esp",
       "Location": "000904:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
@@ -97,13 +97,6 @@
   ],
   "MasterUniqueNpcs": [],
   "MasterSpecialReferences": [
-    {
-      "LocationRefType": "002419:arc_lodgestn.esp",
-      "Marker": "004DEA:arc_lodgestn.esp",
-      "Location": "002407:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
     {
       "LocationRefType": "045CC2:Starfield.esm",
       "Marker": "0008E2:arc_lodgestn.esp",
@@ -129,6 +122,27 @@
       "LocationRefType": "045CC2:Starfield.esm",
       "Marker": "0008E5:arc_lodgestn.esp",
       "Location": "000806:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "002419:arc_lodgestn.esp",
+      "Marker": "004DEA:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "02271F:Starfield.esm",
+      "Marker": "00241F:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
+      "Grid": "32767, 32767",
+      "Unknown": -1
+    },
+    {
+      "LocationRefType": "002418:arc_lodgestn.esp",
+      "Marker": "00241F:arc_lodgestn.esp",
+      "Location": "002407:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1
     },
@@ -240,20 +254,6 @@
     {
       "LocationRefType": "002419:arc_lodgestn.esp",
       "Marker": "004DEA:arc_lodgestn.esp",
-      "Location": "002407:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "LocationRefType": "02271F:Starfield.esm",
-      "Marker": "00241F:arc_lodgestn.esp",
-      "Location": "002407:arc_lodgestn.esp",
-      "Grid": "32767, 32767",
-      "Unknown": -1
-    },
-    {
-      "LocationRefType": "002418:arc_lodgestn.esp",
-      "Marker": "00241F:arc_lodgestn.esp",
       "Location": "002407:arc_lodgestn.esp",
       "Grid": "32767, 32767",
       "Unknown": -1

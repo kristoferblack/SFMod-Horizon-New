@@ -9,13 +9,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "AnimateDistanceOpen",
-            "Data": 2.0
+            "Name": "AnimateDistanceClose",
+            "Data": 4.0
           },
           {
             "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "AnimateDistanceClose",
-            "Data": 4.0
+            "Name": "AnimateDistanceOpen",
+            "Data": 2.0
           }
         ]
       }

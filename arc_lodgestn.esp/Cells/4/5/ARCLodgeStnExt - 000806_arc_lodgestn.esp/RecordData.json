@@ -330,10 +330,11 @@
         "Fov90PlusMinus": -2.3552094,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 9
       },
       "LightBarndoorData": {
-        "Unused": 2
+        "Unused": 4
       },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
@@ -362,10 +363,11 @@
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 589824
       },
       "LightBarndoorData": {
-        "Unused": 17083
+        "Unused": 6
       },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
@@ -419,7 +421,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 3
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-22.300001, -27.800001, 17.4",
@@ -436,7 +439,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 8.648463,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 655369
       },
       "ReferenceGroup": "000919:arc_lodgestn.esp",
       "LightColors": [
@@ -459,7 +463,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 589827
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-11.417884, -19.464867, 3.7000005"
@@ -477,7 +482,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65545
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -500,7 +506,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 8.461708,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 262153
       },
       "LightColors": [
         {
@@ -524,9 +531,12 @@
         "Fov90PlusMinus": -3.2116547,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 589824
       },
-      "LightBarndoorData": {},
+      "LightBarndoorData": {
+        "Unused": 2
+      },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
       "LightStaticShadowMap": false,
@@ -553,7 +563,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65539
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -579,7 +590,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 589834
       },
       "ReferenceGroup": "002091:arc_lodgestn.esp",
       "LightColors": [
@@ -604,7 +616,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 196609
       },
       "LightColors": [
         {
@@ -629,7 +642,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 589832
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -655,7 +669,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 262154
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -684,7 +699,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 196617
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -704,7 +720,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 655364
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "27.9, -22.6, 17.4",
@@ -721,7 +738,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 262153
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "35.100002, -35.2, 22.6",
@@ -738,7 +756,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 327690
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-34.7, -34.5, 22.6",
@@ -755,7 +774,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 65543
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "27.7, 22.7, 17.4",
@@ -774,7 +794,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 262154
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -804,10 +825,11 @@
         "Fov90PlusMinus": 9.33754,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 327690
       },
       "LightBarndoorData": {
-        "Unused": 16968
+        "Unused": 17189
       },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
@@ -835,7 +857,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 2
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -861,7 +884,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 393223
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -891,7 +915,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 655367
       },
       "LightColors": [
         {
@@ -914,7 +939,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 10
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-22.300001, 27.9, 17.4",
@@ -932,7 +958,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 327687
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -954,7 +981,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 262151
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -981,10 +1009,11 @@
         "Fov90PlusMinus": -64.35521,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65536
       },
       "LightBarndoorData": {
-        "Unused": 8
+        "Unused": 16968
       },
       "LightArea": {},
       "ReferenceGroup": "002091:arc_lodgestn.esp",
@@ -1010,7 +1039,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 589832
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1033,7 +1063,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 327686
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -1063,9 +1094,12 @@
         "Fov90PlusMinus": -2.3552094,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 327681
       },
-      "LightBarndoorData": {},
+      "LightBarndoorData": {
+        "Unused": 8
+      },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
       "LightStaticShadowMap": false,
@@ -1089,7 +1123,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 8.461708,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 458761
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "5.8, 9, -8.2"
@@ -1105,7 +1140,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 458762
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-27.6, 22.2, 17.4",
@@ -1124,7 +1160,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65540
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -1149,7 +1186,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 9
       },
       "LightColors": [
         {
@@ -1174,7 +1212,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 458757
       },
       "LightColors": [
         {
@@ -1198,7 +1237,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 65538
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "0, 42.4, 6.6"
@@ -1214,7 +1254,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 589834
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "22.5, -27.7, 17.4",
@@ -1231,7 +1272,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 4
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-11.2, -20.5, 12.6",
@@ -1251,11 +1293,10 @@
         "Fov90PlusMinus": -64.35521,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 3
       },
-      "LightBarndoorData": {
-        "Unused": 17124
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "ReferenceGroup": "002091:arc_lodgestn.esp",
       "FactionRank": 0,
@@ -1283,7 +1324,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 196617
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -1307,7 +1349,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 458761
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1327,7 +1370,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 393225
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1348,7 +1392,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 1
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-35.3, 35.2, 22.6",
@@ -1365,7 +1410,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 458753
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-20.6, -11.400001, 12.6",
@@ -1385,7 +1431,8 @@
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 196617
       },
       "LightBarndoorData": {},
       "LightArea": {},
@@ -1418,7 +1465,8 @@
         "Fov90PlusMinus": -2.3552094,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 524289
       },
       "LightBarndoorData": {},
       "LightArea": {},
@@ -1446,7 +1494,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65546
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -1474,7 +1523,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 131073
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1494,7 +1544,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 524298
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1516,7 +1567,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 131073
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "0, 36.9, 6.6"
@@ -1532,7 +1584,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 6
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-27.5, -22.300001, 17.4",
@@ -1552,11 +1605,10 @@
         "Fov90PlusMinus": -64.35521,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65539
       },
-      "LightBarndoorData": {
-        "Unused": 17065
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "ReferenceGroup": "002091:arc_lodgestn.esp",
       "FactionRank": 0,
@@ -1584,7 +1636,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 589834
       },
       "LightColors": [
         {
@@ -1608,7 +1661,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 589828
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1630,7 +1684,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 4
       },
       "LightColors": [
         {
@@ -1655,7 +1710,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 393224
       },
       "LightColors": [
         {
@@ -1678,7 +1734,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 8.648463,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 589830
       },
       "ReferenceGroup": "000919:arc_lodgestn.esp",
       "LightColors": [
@@ -1702,7 +1759,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 196614
       },
       "LightColors": [
         {
@@ -1725,7 +1783,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 2.130435,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 65536
       },
       "Layer": "1D1DD0:Starfield.esm",
       "Position": "-11.400001, 20.5, 12.5",
@@ -1745,11 +1804,10 @@
         "Fov90PlusMinus": -64.35521,
         "Fade1PlusMinus": 1.0,
         "EndDistanceCap": 6.595643,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 5
       },
-      "LightBarndoorData": {
-        "Unused": 6
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "ReferenceGroup": "002091:arc_lodgestn.esp",
       "FactionRank": 0,
@@ -1775,7 +1833,8 @@
       "Radius": 1.6941402,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.4377727
+        "Fade1PlusMinus": 0.4377727,
+        "Unknown1": 3
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1797,7 +1856,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 458762
       },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
@@ -1827,7 +1887,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 655362
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -1853,7 +1914,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65545
       },
       "LightColors": [
         {
@@ -1878,7 +1940,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 65542
       },
       "LightArea": {},
       "ReferenceGroup": "002087:arc_lodgestn.esp",
@@ -1907,7 +1970,8 @@
       "Radius": 2.9621735,
       "Lighting": {
         "Fov90PlusMinus": -1.5,
-        "Fade1PlusMinus": 0.49507755
+        "Fade1PlusMinus": 0.49507755,
+        "Unknown1": 524289
       },
       "LightArea": {},
       "Layer": "1D1DD0:Starfield.esm",
@@ -1929,7 +1993,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.6,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 1
       },
       "LightColors": [
         {
@@ -1952,7 +2017,8 @@
       "Base": "0CB918:Starfield.esm",
       "Radius": 8.648463,
       "Lighting": {
-        "Fade1PlusMinus": 1.6
+        "Fade1PlusMinus": 1.6,
+        "Unknown1": 262154
       },
       "ReferenceGroup": "000919:arc_lodgestn.esp",
       "LightColors": [
@@ -1976,7 +2042,8 @@
       "Lighting": {
         "Fov90PlusMinus": 5.6447906,
         "Fade1PlusMinus": 1.0,
-        "ShadowDepthBias": 0.58249974
+        "ShadowDepthBias": 0.58249974,
+        "Unknown1": 655368
       },
       "ReferenceGroup": "002090:arc_lodgestn.esp",
       "LightColors": [
@@ -2006,7 +2073,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 17064
+        "Unused": 17159
       },
       "LightArea": {},
       "ReferenceGroup": "0020A0:arc_lodgestn.esp",
@@ -2220,9 +2287,7 @@
         "EndDistanceCap": 6.595643,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {
-        "Unused": 7
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "ReferenceGroup": "002091:arc_lodgestn.esp",
       "FactionRank": 0,
@@ -3627,7 +3692,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 6
+        "Unused": 2
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -3660,7 +3725,9 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {},
+      "LightBarndoorData": {
+        "Unused": 9
+      },
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -3773,7 +3840,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 17002
+        "Unused": 6
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -3839,7 +3906,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 17100
+        "Unused": 16861
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -3906,7 +3973,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 16066
+        "Unused": 16997
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -4138,9 +4205,7 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {
-        "Unused": 17031
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -4169,9 +4234,7 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {
-        "Unused": 6
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -4201,7 +4264,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 17068
+        "Unused": 7
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -4231,7 +4294,9 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {},
+      "LightBarndoorData": {
+        "Unused": 8
+      },
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -4479,9 +4544,7 @@
         "EndDistanceCap": 14.93788,
         "ShadowDepthBias": 0.15
       },
-      "LightBarndoorData": {
-        "Unused": 2
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "LightStaticShadowMap": false,
       "Layer": "1D1DD0:Starfield.esm",
@@ -4517,7 +4580,9 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {},
+      "LightBarndoorData": {
+        "Unused": 8
+      },
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -4609,9 +4674,7 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {
-        "Unused": 8
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [
@@ -4644,7 +4707,7 @@
         "ShadowDepthBias": 0.58249974
       },
       "LightBarndoorData": {
-        "Unused": 8
+        "Unused": 16824
       },
       "LightArea": {},
       "LightStaticShadowMap": false,
@@ -4709,9 +4772,7 @@
         "EndDistanceCap": 38.123096,
         "ShadowDepthBias": 0.58249974
       },
-      "LightBarndoorData": {
-        "Unused": 8
-      },
+      "LightBarndoorData": {},
       "LightArea": {},
       "LightStaticShadowMap": false,
       "LightColors": [

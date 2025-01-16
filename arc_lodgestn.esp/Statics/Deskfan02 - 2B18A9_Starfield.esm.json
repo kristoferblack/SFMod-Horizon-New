@@ -1,0 +1,29 @@
+{
+  "FormKey": "2B18A9:Starfield.esm",
+  "MajorRecordFlagsRaw": 268435456,
+  "EditorID": "Deskfan02",
+  "FormVersion": 576,
+  "Version2": 2,
+  "StarfieldMajorRecordFlags": [
+    "0x10000000"
+  ],
+  "ObjectBounds": {
+    "First": "-0.1159668, -0.028259277, 0",
+    "Second": "0.11730957, 0.3474121, 0.76953125"
+  },
+  "ODTY": 0.0,
+  "Components": [
+    {
+      "MutagenObjectType": "KeywordFormComponent"
+    }
+  ],
+  "Model": {
+    "File": "SetDressing\\Office\\Deskfan\\Deskfan02.nif",
+    "FLLD": "0x01000000"
+  },
+  "MaxAngle": 1.0,
+  "UnknownDNAMFloat": 1.0,
+  "DNAMDataTypeState": [
+    "Break0"
+  ]
+}
